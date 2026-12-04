@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 11:25">
+<yml_catalog date="2026-12-04 10:50">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -90,7 +90,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002354" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-blast-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>3126</price_opt>
@@ -1199,7 +1199,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>130</stock_quantity>
+        <stock_quantity>139</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4614</price_opt>
@@ -1669,7 +1669,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003214" available="true">
-        <stock_quantity>125</stock_quantity>
+        <stock_quantity>110</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-solana-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4362</price_opt>
@@ -2859,7 +2859,7 @@
       <video></video>
       </offer>
         <offer id="ADD0000018" available="true">
-        <stock_quantity>126</stock_quantity>
+        <stock_quantity>127</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-v-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-chornijj/</url>
         <price_opt>7644</price_opt>
@@ -3526,7 +3526,7 @@
       <video></video>
       </offer>
         <offer id="R00000047224" available="true">
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-vud-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-korichnevijj/</url>
         <price_opt>13386</price_opt>
@@ -51857,7 +51857,7 @@
       <video></video>
       </offer>
         <offer id="R00000029655" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-spejjs-komplektaciya-podvijjnijj-na-derevyanikh-nizhkakh-venge-obbivka-flajj-2230/</url>
         <price_opt>10416</price_opt>
@@ -64334,7 +64334,7 @@
       <video></video>
       </offer>
         <offer id="R00000049885" available="true">
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-komplektaciya-khrom-p4-mekhanizm-m-2-anyfix-obbivka-ameli-kofe/</url>
         <price_opt>11214</price_opt>
@@ -64839,8 +64839,8 @@
         <param name="Об'єм упаковки:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000055268" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000055268" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-komplektaciya-khrom-p4-mekhanizm-m-2-anyfix-obbivka-mustang-karamel/</url>
         <price_opt>11508</price_opt>
@@ -65848,8 +65848,8 @@
         <param name="Об'єм пакуванння:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000057429" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000057429" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-virdzhiniya-komplektaciya-vud-gorikh-mekhanizm-m-1-tilt-obbivka-rokki-18/</url>
         <price_opt>8388</price_opt>
@@ -68879,7 +68879,7 @@
       <video></video>
       </offer>
         <offer id="R00000050534" available="true">
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>7554</price_opt>
@@ -72154,7 +72154,7 @@
       <video></video>
       </offer>
         <offer id="R00000054507" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>7728</price_opt>
@@ -78873,7 +78873,7 @@
       <video></video>
       </offer>
         <offer id="R00000042548" available="true">
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-plastik-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>4974</price_opt>
@@ -79219,7 +79219,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002873" available="true">
-        <stock_quantity>31</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-spajjder-yu-komplektaciya-plastik-mekhanizm-piastra-obbivka-sitka-chorna/</url>
         <price_opt>2994</price_opt>
@@ -79453,8 +79453,8 @@
         <param name="Об'єм упаковки:">0,13 м3</param>
       <video></video>
       </offer>
-        <offer id="ADD0002872" available="true">
-        <stock_quantity>45</stock_quantity>
+        <offer id="ADD0002872" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-spajjder-yu-komplektaciya-khrom-mekhanizm-piastra-obbivka-sitka-chorna/</url>
         <price_opt>3132</price_opt>
@@ -101100,7 +101100,7 @@
       <video></video>
       </offer>
         <offer id="R00000076335" available="true">
-        <stock_quantity>161182</stock_quantity>
+        <stock_quantity>121</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/komplekt-stilciv-office-chrom-sbof-01chr/</url>
         <price_opt>6330</price_opt>
@@ -101142,7 +101142,7 @@
       <video></video>
       </offer>
         <offer id="R00000076336" available="true">
-        <stock_quantity>161217</stock_quantity>
+        <stock_quantity>115</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/komplekt-stilciv-office-sbof-01/</url>
         <price_opt>6330</price_opt>
@@ -101184,7 +101184,7 @@
       <video></video>
       </offer>
         <offer id="R00000076325" available="true">
-        <stock_quantity>160083</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-igrove-sportdrive-game-black-sd-15/</url>
         <price_opt>6522</price_opt>
@@ -101229,7 +101229,7 @@
       <video></video>
       </offer>
         <offer id="R00000076349" available="true">
-        <stock_quantity>162607</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-02/</url>
         <price_opt>18660</price_opt>
@@ -101274,7 +101274,7 @@
       <video></video>
       </offer>
         <offer id="R00000076338" available="true">
-        <stock_quantity>161459</stock_quantity>
+        <stock_quantity>25</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-03/</url>
         <price_opt>18660</price_opt>
@@ -101319,7 +101319,7 @@
       <video></video>
       </offer>
         <offer id="R00000076330" available="true">
-        <stock_quantity>160644</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-air-pump-up-ap-01/</url>
         <price_opt>22974</price_opt>
@@ -101368,7 +101368,7 @@
       <video></video>
       </offer>
         <offer id="R00000076331" available="true">
-        <stock_quantity>160970</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-air-pump-up-ap-02/</url>
         <price_opt>22974</price_opt>
@@ -101417,7 +101417,7 @@
       <video></video>
       </offer>
         <offer id="R00000076326" available="true">
-        <stock_quantity>160123</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-bhd-01/</url>
         <price_opt>22974</price_opt>
@@ -101465,7 +101465,7 @@
       <video></video>
       </offer>
         <offer id="R00000076329" available="true">
-        <stock_quantity>160539</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-black-bhd-06/</url>
         <price_opt>26118</price_opt>
@@ -101513,7 +101513,7 @@
       <video></video>
       </offer>
         <offer id="R00000076327" available="true">
-        <stock_quantity>160354</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-gold-bhd-05/</url>
         <price_opt>21102</price_opt>
@@ -101561,7 +101561,7 @@
       <video></video>
       </offer>
         <offer id="R00000076328" available="true">
-        <stock_quantity>160450</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-grey-bhd-03/</url>
         <price_opt>22974</price_opt>
@@ -101609,7 +101609,7 @@
       <video></video>
       </offer>
         <offer id="R00000076350" available="true">
-        <stock_quantity>162670</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-nietzsche-bhn-01/</url>
         <price_opt>22974</price_opt>
@@ -101659,7 +101659,7 @@
       <video></video>
       </offer>
         <offer id="R00000076351" available="true">
-        <stock_quantity>162703</stock_quantity>
+        <stock_quantity>21</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-nietzsche-bhn-02/</url>
         <price_opt>22974</price_opt>
@@ -101708,55 +101708,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076337" available="false">
-        <stock_quantity>161275</stock_quantity>
-        <origin>Китай</origin>
-        <url>https://richmangroup.com.ua/product/krislo-soft-arm-pu-black-massage-spumb_alu-03/</url>
-        <price_opt></price_opt>
-        <price></price>
-        <currencyId>UAH</currencyId>
-        <categoryId>2</categoryId>
-        <vendor>Richman</vendor>
-        <uktzed>9401</uktzed>
-        <warranty>12 місяців</warranty>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-1.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-2.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-7.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-3.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-4.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-5.jpg</picture>
-        <picture>https://richmangroup.com.ua/wp-content/uploads/2026/09/krislo-soft-arm-pu-black-massage-spumb_alu-03-6.jpg</picture>
-        <name_ua_full>Крісло Soft Arm PU Black Massage SPUMb_alu-03</name_ua_full>
-        <name_ua>Крісло Richman Soft Arm PU Black Massage SPUMb_alu-03</name_ua>
-        <name>Кресло Richman Soft Arm PU Black Massage SPUMb_alu-03</name>
-        <description_ua><![CDATA[Крісло «Soft Arm PU» – це втілення абсолютного комфорту та релаксу, розроблене для тих, хто цінує зручність як під час напруженої роботи, так і в хвилини відпочинку. Його головна особливість полягає у поєднанні продуманої ергономіки та вбудованої системи вібромасажу, що перетворює звичайне робоче місце на справжню зону для відновлення сил. Основою бездоганної м'якості та зручності крісла є використання трьох різних видів поролону у внутрішньому наповненні. Таке технологічне рішення не лише дарує користувачеві відчуття всебічного комфорту, а й гарантує довговічність виробу: крісло миттєво відновлює свою форму після навантаження та не продавлюється навіть за умови багаторічного використання. Унікальною перевагою «Soft Arm PU» є інтегрована функція вібромасажу з різними режимами та рівнями інтенсивності, яка допомагає зняти втому та розслабити м'язи спини. Для активації системи достатньо підключити крісло до електромережі та обрати бажаний режим за допомогою інтуїтивно зрозумілого пульта керування. Для максимальної зручності в конструкції передбачена спеціальна кишеня, де можна зберігати пульт та дрібні особисті речі. Крісло має всі необхідні функції для індивідуального налаштування. Надійний механізм гойдання дозволяє плавно відхилятися, знімаючи напругу з хребта після тривалого робочого дня. Регулювання сидіння за висотою допомагає адаптувати крісло під зріст користувача, а м'які підлокітники створюють додаткову опору для рук, розвантажуючи плечовий пояс і шию. Дизайн та матеріали крісла підкреслюють його преміальний статус. Оббивка виконана з високоякісного дизайнерського шкірозамінника чорного кольору, прикрашеного елегантним ромбоподібним тисненням. Міцність конструкції гарантує надійна алюмінієва хрестовина, яка розрахована на підвищені експлуатаційні навантаження та забезпечує виробу довговічність. Прогумовані ролики гарантують безшумне та плавне пересування, дбайливо захищаючи ламінат чи паркет від пошкоджень. Крісло «Soft Arm PU» – це гармонійне поєднання стильного дизайну, передових технологій релаксу та надійності. Інтегрований масаж, багатошарове наповнення та якісні матеріали роблять цю модель ідеальним вибором для щоденного комфорту та повноцінного відпочинку. Зверніть увагу: відтінки кольорів товарів на фотографіях можуть незначно відрізнятися від реальних через індивідуальні налаштування екранів (телефонів, планшетів, комп’ютерів), освітлення під час зйомки та інші фактори. Ми прагнемо передати зовнішній вигляд товарів якомога точніше, але незначні візуальні відмінності можливі.]]></description_ua>
-        <description><![CDATA[Кресло «Soft Arm PU» – это воплощение абсолютного комфорта и релакса, разработанное для тех, кто ценит удобство как во время напряженной работы, так и в минуты отдыха. Его главная особенность заключается в сочетании продуманной эргономики и встроенной системы вибромассажа, что превращает обычное рабочее место в настоящую зону для восстановления сил. Основой безупречной мягкости и удобства кресла является использование трех различных видов поролона во внутреннем наполнении. Такое технологическое решение не только дарит пользователю ощущение всестороннего комфорта, но и гарантирует долговечность изделия: кресло мгновенно восстанавливает свою форму после нагрузки и не продавливается даже при условии многолетнего использования. Уникальным преимуществом «Soft Arm PU» является интегрированная функция вибромассажа с различными режимами и уровнями интенсивности, которая помогает снять усталость и расслабить мышцы спины. Для активации системы достаточно подключить кресло к электросети и выбрать желаемый режим с помощью интуитивно понятного пульта управления. Для максимального удобства в конструкции предусмотрен специальный карман, где можно хранить пульт и мелкие личные вещи. Кресло имеет все необходимые функции для индивидуальной настройки. Надежный механизм качания позволяет плавно отклоняться, снимая напряжение с позвоночника после длительного рабочего дня. Регулировка сиденья по высоте помогает адаптировать кресло под рост пользователя, а мягкие подлокотники создают дополнительную опору для рук, разгружая плечевой пояс и шею. Дизайн и материалы кресла подчеркивают его премиальный статус. Обивка выполнена из высококачественного дизайнерского кожзаменителя черного цвета, украшенного элегантным ромбовидным тиснением. Прочность конструкции гарантирует надежная алюминиевая крестовина, которая рассчитана на повышенные эксплуатационные нагрузки и обеспечивает изделию долговечность. Прорезиненные ролики гарантируют бесшумное и плавное передвижение, бережно защищая ламинат или паркет от повреждений. Кресло «Soft Arm PU» – это гармоничное сочетание стильного дизайна, передовых технологий релакса и надежности. Интегрированный массаж, многослойное наполнение и качественные материалы делают эту модель идеальным выбором для ежедневного комфорта и полноценного отдыха. Обратите внимание: оттенки цветов товаров на фотографиях могут незначительно отличаться от реальных из-за индивидуальных настроек экранов (телефонов, планшетов, компьютеров), освещения во время съемки и других факторов. Мы стремимся передать внешний вид товаров как можно точнее, но незначительные визуальные отличия возможны.]]></description>
-        <param name="Модель:">Soft Arm PU</param>
-        <param name="Механізм гойдання:">М-1 (Tilt)</param>
-        <param name="Матеріал оббивки:">Екошкіра</param>
-        <param name="Колір оббивки:">Чорний</param>
-        <param name="Підлокітники:">Пластик з м'якими накладками</param>
-        <param name="Хрестовина:">Алюм</param>
-        <param name="Колеса:">Прогумовані</param>
-        <param name="Гарантійний термін:">18 місяців</param>
-        <param name="Висота виробу в нижньому положенні:">1170 мм</param>
-        <param name="Висота виробу в верхньому положенні:">1260 мм</param>
-        <param name="Висота сидіння в нижньому положенні:">560 мм</param>
-        <param name="Висота сидіння в верхньому положенні:">650 мм</param>
-        <param name="Висота від підлоги до підлокітників:">740 мм</param>
-        <param name="Висота спинки:">740 мм</param>
-        <param name="Відстань між підлокітниками:">550 мм</param>
-        <param name="Ширина сидіння:">550 мм</param>
-        <param name="Глибина сидіння:">550 мм</param>
-        <param name="Ширина виробу:">650 мм</param>
-        <param name="Глибина виробу:">540 мм</param>
-        <param name="Габарити упаковки:">800 x 400 x 650 мм</param>
-        <param name="Об'єм упаковки:">0,208 м3</param>
-        <param name="Об'ємна вага:">52 кг</param>
-      <video></video>
-      </offer>
         <offer id="R00000076332" available="true">
-        <stock_quantity>161076</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-leather-st-01/</url>
         <price_opt>22974</price_opt>
@@ -101805,7 +101758,7 @@
       <video></video>
       </offer>
         <offer id="R00000076333" available="true">
-        <stock_quantity>161104</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-st-03/</url>
         <price_opt>22974</price_opt>
@@ -101854,7 +101807,7 @@
       <video></video>
       </offer>
         <offer id="R00000076334" available="true">
-        <stock_quantity>161140</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-st-04/</url>
         <price_opt>24588</price_opt>
@@ -101903,7 +101856,7 @@
       <video></video>
       </offer>
         <offer id="R00000076354" available="true">
-        <stock_quantity>162965</stock_quantity>
+        <stock_quantity>45</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-lux-2-motors-flo-01/</url>
         <price_opt>13128</price_opt>
@@ -101939,7 +101892,7 @@
       <video></video>
       </offer>
         <offer id="R00000076352" available="true">
-        <stock_quantity>162910</stock_quantity>
+        <stock_quantity>102</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5490</price_opt>
@@ -101976,7 +101929,7 @@
       <video></video>
       </offer>
         <offer id="R00000076353" available="true">
-        <stock_quantity>162949</stock_quantity>
+        <stock_quantity>183</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-white-fbsth-02/</url>
         <price_opt>5304</price_opt>
@@ -102011,7 +101964,7 @@
       <video></video>
       </offer>
         <offer id="R00000076344" available="true">
-        <stock_quantity>161813</stock_quantity>
+        <stock_quantity>167</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-1200-kh-600-bst-01/</url>
         <price_opt>6372</price_opt>
@@ -102051,7 +102004,7 @@
       <video></video>
       </offer>
         <offer id="R00000076341" available="true">
-        <stock_quantity>161629</stock_quantity>
+        <stock_quantity>33</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-glass-1200-kh-600-bst-11-new/</url>
         <price_opt>12894</price_opt>
@@ -102090,7 +102043,7 @@
       <video></video>
       </offer>
         <offer id="R00000076340" available="true">
-        <stock_quantity>161578</stock_quantity>
+        <stock_quantity>65</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-corner-black-1450-kh-850-bstc-01/</url>
         <price_opt>9372</price_opt>
@@ -102131,7 +102084,7 @@
       <video></video>
       </offer>
         <offer id="R00000076343" available="true">
-        <stock_quantity>161786</stock_quantity>
+        <stock_quantity>40</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-game-black-rgb-led-1200-kh-600-bst-01led/</url>
         <price_opt>7968</price_opt>
@@ -102170,7 +102123,7 @@
       <video></video>
       </offer>
         <offer id="R00000076347" available="true">
-        <stock_quantity>161993</stock_quantity>
+        <stock_quantity>66</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-black-bsth-01/</url>
         <price_opt>5868</price_opt>
@@ -102209,7 +102162,7 @@
       <video></video>
       </offer>
         <offer id="R00000076348" available="true">
-        <stock_quantity>162520</stock_quantity>
+        <stock_quantity>38</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-white-bsth-02/</url>
         <price_opt>5868</price_opt>
@@ -102247,7 +102200,7 @@
       <video></video>
       </offer>
         <offer id="R00000076346" available="true">
-        <stock_quantity>161928</stock_quantity>
+        <stock_quantity>91</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-1400-kh-600-bstl-01/</url>
         <price_opt>8904</price_opt>
@@ -102287,7 +102240,7 @@
       <video></video>
       </offer>
         <offer id="R00000076339" available="true">
-        <stock_quantity>161492</stock_quantity>
+        <stock_quantity>24</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-bstls-01/</url>
         <price_opt>18522</price_opt>
@@ -102332,7 +102285,7 @@
       <video></video>
       </offer>
         <offer id="R00000076345" available="true">
-        <stock_quantity>161892</stock_quantity>
+        <stock_quantity>98</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-1200-kh-600-bst-02/</url>
         <price_opt>6372</price_opt>
@@ -102372,7 +102325,7 @@
       <video></video>
       </offer>
         <offer id="R00000076342" available="true">
-        <stock_quantity>161661</stock_quantity>
+        <stock_quantity>36</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-glass-1200-kh-600-bst-12-new/</url>
         <price_opt>12894</price_opt>
