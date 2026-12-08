@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 11:35">
+<yml_catalog date="2026-12-08 11:06">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -90,7 +90,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002354" available="true">
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-blast-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>3126</price_opt>
@@ -377,7 +377,7 @@
       <video></video>
       </offer>
         <offer id="R00000046588" available="true">
-        <stock_quantity>136</stock_quantity>
+        <stock_quantity>135</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-dekart-komplektaciya-khrom-mekhanizm-synshro-obbivka-sitka-chorna/</url>
         <price_opt>6558</price_opt>
@@ -641,7 +641,7 @@
       <video></video>
       </offer>
         <offer id="R00000052540" available="true">
-        <stock_quantity>49</stock_quantity>
+        <stock_quantity>48</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-ergoteks-komplektaciya-alyum-mekhanizm-synchro-obbivka-sitka-sira/</url>
         <price_opt>20208</price_opt>
@@ -1199,7 +1199,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>144</stock_quantity>
+        <stock_quantity>139</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4614</price_opt>
@@ -1556,7 +1556,7 @@
       <video></video>
       </offer>
         <offer id="R00000053308" available="true">
-        <stock_quantity>32</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-skajjlajjn-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chorna/</url>
         <price_opt>5598</price_opt>
@@ -1882,7 +1882,7 @@
       <video></video>
       </offer>
         <offer id="IM0000033" available="true">
-        <stock_quantity>703</stock_quantity>
+        <stock_quantity>626</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-ultra-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chornijj/</url>
         <price_opt>2730</price_opt>
@@ -3676,7 +3676,7 @@
       <video></video>
       </offer>
         <offer id="ADD0001742" available="true">
-        <stock_quantity>31</stock_quantity>
+        <stock_quantity>30</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-korichnevijj/</url>
         <price_opt>12096</price_opt>
@@ -3821,7 +3821,7 @@
       <video></video>
       </offer>
         <offer id="ADD0001832" available="true">
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-shkira-lyuks-korichneva-kombinovana/</url>
         <price_opt>18228</price_opt>
@@ -4107,7 +4107,7 @@
       <video></video>
       </offer>
         <offer id="R00000041853" available="true">
-        <stock_quantity>141</stock_quantity>
+        <stock_quantity>140</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chorna/</url>
         <price_opt>8694</price_opt>
@@ -4963,7 +4963,7 @@
       <video></video>
       </offer>
         <offer id="R00000041551" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/pidstavka-dlya-kvitiv-vodospad-malenka/</url>
         <price_opt>3306</price_opt>
@@ -60503,7 +60503,7 @@
       <video></video>
       </offer>
         <offer id="R00000049544" available="true">
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-atlant-komplektaciya-khrom-p1-mekhanizm-m-2-anyfix-obbivka-misti-shokolad/</url>
         <price_opt>7098</price_opt>
@@ -61475,7 +61475,7 @@
       <video></video>
       </offer>
         <offer id="R00000049870" available="true">
-        <stock_quantity>18</stock_quantity>
+        <stock_quantity>17</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>6414</price_opt>
@@ -65848,8 +65848,8 @@
         <param name="Об'єм пакуванння:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000057429" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000057429" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-virdzhiniya-komplektaciya-vud-gorikh-mekhanizm-m-1-tilt-obbivka-rokki-18/</url>
         <price_opt>8388</price_opt>
@@ -71242,7 +71242,7 @@
       <video></video>
       </offer>
         <offer id="R00000056472" available="true">
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-plastik-rich-mekhanizm-m-1-tilt-obbivka-flajj-2230/</url>
         <price_opt>7062</price_opt>
@@ -71830,7 +71830,7 @@
       <video></video>
       </offer>
         <offer id="R00000052866" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-salviya-15/</url>
         <price_opt>7728</price_opt>
@@ -72047,7 +72047,7 @@
       <video></video>
       </offer>
         <offer id="R00000052565" available="true">
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-florida-blek/</url>
         <price_opt>8064</price_opt>
@@ -72101,7 +72101,7 @@
       <video></video>
       </offer>
         <offer id="R00000054508" available="true">
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-prajjm-espreso/</url>
         <price_opt>9330</price_opt>
@@ -72154,7 +72154,7 @@
       <video></video>
       </offer>
         <offer id="R00000054507" available="true">
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>7728</price_opt>
@@ -79219,7 +79219,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002873" available="true">
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>31</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-spajjder-yu-komplektaciya-plastik-mekhanizm-piastra-obbivka-sitka-chorna/</url>
         <price_opt>2994</price_opt>
@@ -79453,8 +79453,8 @@
         <param name="Об'єм упаковки:">0,13 м3</param>
       <video></video>
       </offer>
-        <offer id="ADD0002872" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="ADD0002872" available="true">
+        <stock_quantity>45</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-spajjder-yu-komplektaciya-khrom-mekhanizm-piastra-obbivka-sitka-chorna/</url>
         <price_opt>3132</price_opt>
@@ -106703,7 +106703,7 @@
       <video></video>
       </offer>
         <offer id="R00000076350" available="true">
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-nietzsche-bhn-01/</url>
         <price_opt>22974</price_opt>
@@ -106986,7 +106986,7 @@
       <video></video>
       </offer>
         <offer id="R00000076352" available="true">
-        <stock_quantity>102</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5490</price_opt>
@@ -107023,7 +107023,7 @@
       <video></video>
       </offer>
         <offer id="R00000076353" available="true">
-        <stock_quantity>183</stock_quantity>
+        <stock_quantity>182</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-white-fbsth-02/</url>
         <price_opt>5304</price_opt>
@@ -107058,7 +107058,7 @@
       <video></video>
       </offer>
         <offer id="R00000076344" available="true">
-        <stock_quantity>167</stock_quantity>
+        <stock_quantity>155</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-1200-kh-600-bst-01/</url>
         <price_opt>6372</price_opt>
@@ -107137,7 +107137,7 @@
       <video></video>
       </offer>
         <offer id="R00000076340" available="true">
-        <stock_quantity>65</stock_quantity>
+        <stock_quantity>64</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-corner-black-1450-kh-850-bstc-01/</url>
         <price_opt>9372</price_opt>
@@ -107178,7 +107178,7 @@
       <video></video>
       </offer>
         <offer id="R00000076343" available="true">
-        <stock_quantity>40</stock_quantity>
+        <stock_quantity>39</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-game-black-rgb-led-1200-kh-600-bst-01led/</url>
         <price_opt>7968</price_opt>
@@ -107334,7 +107334,7 @@
       <video></video>
       </offer>
         <offer id="R00000076339" available="true">
-        <stock_quantity>24</stock_quantity>
+        <stock_quantity>23</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-bstls-01/</url>
         <price_opt>18522</price_opt>
@@ -107379,7 +107379,7 @@
       <video></video>
       </offer>
         <offer id="R00000076345" available="true">
-        <stock_quantity>98</stock_quantity>
+        <stock_quantity>97</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-1200-kh-600-bst-02/</url>
         <price_opt>6372</price_opt>
@@ -107455,6 +107455,1965 @@
         <param name="Кількість виробів у пакуванні:">1</param>
         <param name="Габарити пакування:">1260 x 700 x 140 мм</param>
         <param name="Об'єм пакування:">0,123 м3</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087116" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/karpatskya-150cm</url>
+        <price_opt>1026</price_opt>
+        <price>1236</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087116.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087116_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087116_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087116_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087116_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Карпатська з білими кінчиками 1,5 м (738419)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Карпатська з білими кінчиками 1,5 м</name_ua>
+        <name>Елка искусственная Richman Карпатская с белыми кончиками 1,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Карпатська» заввишки 1,5 м з м'якою хвоєю довжиною 3–5 см і білим напиленням на кінчиках, схожим на іній. Крона пишна, конічної форми, звужується до гострої верхівки, як у гірської ялини. Гілки обгорнуті матеріалом під колір натуральної деревини, тому ялинка виглядає природно навіть зблизька. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Карпатская» высотой 1,5 м с мягкой хвоей длиной 3–5 см и белым напылением на кончиках, похожим на иней. Крона пышная, конической формы, сужающаяся к острой верхушке, как у горной ели. Ветви обернуты материалом под цвет натурального дерева, поэтому елка выглядит естественно даже вблизи. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">230</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087117" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/karpatskya-180cm</url>
+        <price_opt>1452</price_opt>
+        <price>1746</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087117.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087117_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087117_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087117_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087117_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Карпатська з білими кінчиками 1,8 м (106983)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Карпатська з білими кінчиками 1,8 м</name_ua>
+        <name>Елка искусственная Richman Карпатская с белыми кончиками 1,8м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Карпатська» заввишки 1,8 м з м'якою хвоєю довжиною 3–5 см і білим напиленням на кінчиках, схожим на іній. Крона пишна, конічної форми, звужується до гострої верхівки, як у гірської ялини. Гілки обгорнуті матеріалом під колір натуральної деревини, тому ялинка виглядає природно навіть зблизька. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Карпатская» высотой 1,8 м с мягкой хвоей длиной 3–5 см и белым напылением на кончиках, похожим на иней. Крона пышная, конической формы, сужающаяся к острой верхушке, как у горной ели. Ветви обернуты материалом под цвет натурального дерева, поэтому елка выглядит естественно даже вблизи. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">380</param>
+        <param name="Кількість рядів:">13</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087118" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/karpatskya-200cm</url>
+        <price_opt>1716</price_opt>
+        <price>2064</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087118.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087118_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087118_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087118_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087118_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Карпатська з білими кінчиками 2,0 м (912540)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Карпатська з білими кінчиками 2,0 м</name_ua>
+        <name>Елка искусственная Richman Карпатская с белыми кончиками 2,0 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Карпатська» заввишки 2,0 м з м'якою хвоєю довжиною 3–5 см і білим напиленням на кінчиках, схожим на іній. Крона пишна, конічної форми, звужується до гострої верхівки, як у гірської ялини. Гілки обгорнуті матеріалом під колір натуральної деревини, тому ялинка виглядає природно навіть зблизька. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Карпатская» высотой 2,0 м с мягкой хвоей длиной 3–5 см и белым напылением на кончиках, похожим на иней. Крона пышная, конической формы, сужающаяся к острой верхушке, как у горной ели. Ветви обернуты материалом под цвет натурального дерева, поэтому елка выглядит естественно даже вблизи. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">406</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087119" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/karpatskya-220cm</url>
+        <price_opt>2004</price_opt>
+        <price>2406</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087119_6.png</picture>
+        <name_ua_full>Ялинка штучна Карпатська з білими кінчиками 2,2 м (208347)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Карпатська з білими кінчиками 2,2 м</name_ua>
+        <name>Елка искусственная Richman Карпатская с белыми кончиками 2,2м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Карпатська» заввишки 2,2 м з м'якою хвоєю довжиною 3–5 см і білим напиленням на кінчиках, схожим на іній. Крона пишна, конічної форми, звужується до гострої верхівки, як у гірської ялини. Гілки обгорнуті матеріалом під колір натуральної деревини, тому ялинка виглядає природно навіть зблизька. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Карпатская» высотой 2,2 м с мягкой хвоей длиной 3–5 см и белым напылением на кончиках, похожим на иней. Крона пышная, конической формы, сужающаяся к острой верхушке, как у горной ели. Ветви обернуты материалом под цвет натурального дерева, поэтому елка выглядит естественно даже вблизи. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">476</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087120" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/karpatskya-250cm</url>
+        <price_opt>2964</price_opt>
+        <price>3558</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087120_6.png</picture>
+        <name_ua_full>Ялинка штучна Карпатська з білими кінчиками 2,5 м (647092)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Карпатська з білими кінчиками 2,5 м</name_ua>
+        <name>Елка искусственная Richman Карпатская с белыми кончиками 2,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Карпатська» заввишки 2,5 м з м'якою хвоєю довжиною 3–5 см і білим напиленням на кінчиках, схожим на іній. Крона пишна, конічної форми, звужується до гострої верхівки, як у гірської ялини. Гілки обгорнуті матеріалом під колір натуральної деревини, тому ялинка виглядає природно навіть зблизька. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Карпатская» высотой 2,5 м с мягкой хвоей длиной 3–5 см и белым напылением на кончиках, похожим на иней. Крона пышная, конической формы, сужающаяся к острой верхушке, как у горной ели. Ветви обернуты материалом под цвет натурального дерева, поэтому елка выглядит естественно даже вблизи. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">150</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">625</param>
+        <param name="Кількість рядів:">17</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087121" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/kazka-150cm</url>
+        <price_opt>978</price_opt>
+        <price>1176</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087121.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087121_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087121_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087121_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087121_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Казка 1,5 м (573290)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Казка 1,5 м</name_ua>
+        <name>Елка искусственная Richman Сказка 1,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Казка» заввишки 1,5 м з м'якою реалістичною хвоєю довжиною 3–5 см. Крона пишна, конічної форми, і виглядає як справжнє деревце. Ялинка без декору, тож її легко прикрасити в будь-якому стилі: від класичних червоно-золотих іграшок до мінімалістичних світлих прикрас. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Сказка» высотой 1,5 м с мягкой реалистичной хвоей длиной 3–5 см. Крона пышная, конической формы и выглядит как настоящее деревце. Елка без декора и ее легко украсить в любом стиле: от классических красно-золотых игрушек до минималистических светлых украшений. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Казка</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">175</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087122" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/kazka-180cm</url>
+        <price_opt>1278</price_opt>
+        <price>1536</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087122.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087122_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087122_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087122_4.png</picture>
+        <name_ua_full>Ялинка штучна Казка 1,8 м (695283)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Казка 1,8 м</name_ua>
+        <name>Елка искусственная Richman Сказка 1,8м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Казка» заввишки 1,8 м з м'якою реалістичною хвоєю довжиною 3–5 см. Крона пишна, конічної форми, і виглядає як справжнє деревце. Ялинка без декору, тож її легко прикрасити в будь-якому стилі: від класичних червоно-золотих іграшок до мінімалістичних світлих прикрас. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Сказка» высотой 1,8 м с мягкой реалистичной хвоей длиной 3–5 см. Крона пышная, конической формы и выглядит как настоящее деревце. Елка без декора и ее легко украсить в любом стиле: от классических красно-золотых игрушек до минималистических светлых украшений. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Казка</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">110</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">266</param>
+        <param name="Кількість рядів:">12</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087123" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/kazka-200cm</url>
+        <price_opt>1488</price_opt>
+        <price>1788</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087123.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087123_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087123_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087123_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087123_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Казка 2,0 м (481937)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Казка 2,0 м</name_ua>
+        <name>Елка искусственная Richman Сказка 2,0 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Казка» заввишки 2,0 м з м'якою реалістичною хвоєю довжиною 3–5 см. Крона пишна, конічної форми, і виглядає як справжнє деревце. Ялинка без декору, тож її легко прикрасити в будь-якому стилі: від класичних червоно-золотих іграшок до мінімалістичних світлих прикрас. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Сказка» высотой 2,0 м с мягкой реалистичной хвоей длиной 3–5 см. Крона пышная, конической формы и выглядит как настоящее деревце. Елка без декора и ее легко украсить в любом стиле: от классических красно-золотых игрушек до минималистических светлых украшений. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Казка</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">120</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">350</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087124" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/kazka-220cm</url>
+        <price_opt>1752</price_opt>
+        <price>2106</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087124.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087124_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087124_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087124_4.png</picture>
+        <name_ua_full>Ялинка штучна Казка 2,2 м (492805)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Казка 2,2 м</name_ua>
+        <name>Елка искусственная Richman Сказка 2,2м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Казка» заввишки 2,2 м з м'якою реалістичною хвоєю довжиною 3–5 см. Крона пишна, конічної форми, і виглядає як справжнє деревце. Ялинка без декору, тож її легко прикрасити в будь-якому стилі: від класичних червоно-золотих іграшок до мінімалістичних світлих прикрас. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Сказка» высотой 2,2 м с мягкой реалистичной хвоей длиной 3–5 см. Крона пышная, конической формы и выглядит как настоящее деревце. Елка без декора и ее легко украсить в любом стиле: от классических красно-золотых игрушек до минималистических светлых украшений. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Казка</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">413</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087125" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/kazka-250cm</url>
+        <price_opt>2688</price_opt>
+        <price>3228</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087125.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087125_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087125_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087125_4.jpg</picture>
+        <name_ua_full>Ялинка штучна Казка 2,5 м (983671)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Казка 2,5 м</name_ua>
+        <name>Елка искусственная Richman Сказка 2,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Казка» заввишки 2,5 м з м'якою реалістичною хвоєю довжиною 3–5 см. Крона пишна, конічної форми, і виглядає як справжнє деревце. Ялинка без декору, тож її легко прикрасити в будь-якому стилі: від класичних червоно-золотих іграшок до мінімалістичних світлих прикрас. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Сказка» высотой 2,5 м с мягкой реалистичной хвоей длиной 3–5 см. Крона пышная, конической формы и выглядит как настоящее деревце. Елка без декора и ее легко украсить в любом стиле: от классических красно-золотых игрушек до минималистических светлых украшений. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Казка</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">150</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Кількість гілок, шт:">585</param>
+        <param name="Кількість рядів:">17</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087126" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/elitna-150cm</url>
+        <price_opt>1242</price_opt>
+        <price>1494</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087126.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087126_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087126_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087126_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087126_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Елітна з шишками 1,5 м (420681)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Елітна з шишками 1,5 м</name_ua>
+        <name>Елка искусственная Richman Элитная с шишками 1,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Елітна» заввишки 1,5 м з натуральними шишками та білим інеєм на кінчиках хвої. Вона виглядає як справжня лісова ялина, але не осипається і служить багато сезонів. Хвоя за формою й довжиною повторює живу, а гілки обгорнуті плівкою натурального кольору, тому ялинка виглядає живою навіть зблизька. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Элитная» высотой 1,5 м с натуральными шишками и белым инеем на кончиках хвои. Она выглядит как настоящая лесная ель, но не осыпается и служит много сезонов. Хвоя по форме и длине повторяет живую, а ветки обернуты пленкой натурального цвета, поэтому елка выглядит живой даже вблизи. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Елітна</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Натуральні шишки</param>
+        <param name="Кількість гілок, шт:">260</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087127" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/elitna-180cm</url>
+        <price_opt>1914</price_opt>
+        <price>2298</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087127.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087127_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087127_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087127_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087127_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Елітна з шишками 1,8 м (562038)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Елітна з шишками 1,8 м</name_ua>
+        <name>Елка искусственная Richman Элитная с шишками 1,8м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Елітна» заввишки 1,8 м з натуральними шишками та білим інеєм на кінчиках хвої. Вона виглядає як справжня лісова ялина, але не осипається і служить багато сезонів. Хвоя за формою й довжиною повторює живу, а гілки обгорнуті плівкою натурального кольору, тому ялинка виглядає живою навіть зблизька. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Элитная» высотой 1,8 м с натуральными шишками и белым инеем на кончиках хвои. Она выглядит как настоящая лесная ель, но не осыпается и служит много сезонов. Хвоя по форме и длине повторяет живую, а ветки обернуты пленкой натурального цвета, поэтому елка выглядит живой даже вблизи. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Елітна</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Натуральні шишки</param>
+        <param name="Кількість гілок, шт:">390</param>
+        <param name="Кількість рядів:">13</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087128" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/elitna-200cm</url>
+        <price_opt>2004</price_opt>
+        <price>2406</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087128.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087128_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087128_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087128_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087128_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Елітна з шишками 2,0 м (527614)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Елітна з шишками 2,0 м</name_ua>
+        <name>Елка искусственная Richman Элитная с шишками 2,0м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Елітна» заввишки 2,0 м з натуральними шишками та білим інеєм на кінчиках хвої. Вона виглядає як справжня лісова ялина, але не осипається і служить багато сезонів. Хвоя за формою й довжиною повторює живу, а гілки обгорнуті плівкою натурального кольору, тому ялинка виглядає живою навіть зблизька. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Элитная» высотой 2,0 м с натуральными шишками и белым инеем на кончиках хвои. Она выглядит как настоящая лесная ель, но не осыпается и служит много сезонов. Хвоя по форме и длине повторяет живую, а ветки обернуты пленкой натурального цвета, поэтому елка выглядит живой даже вблизи. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Елітна</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Натуральні шишки</param>
+        <param name="Кількість гілок, шт:">470</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087129" available="true">
+        <stock_quantity>1</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/elitna-220cm</url>
+        <price_opt>2316</price_opt>
+        <price>2784</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087129_6.jpg</picture>
+        <name_ua_full>Ялинка штучна Елітна з шишками 2,2 м (752901)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Елітна з шишками 2,2 м</name_ua>
+        <name>Елка искусственная Richman Элитная с шишками 2,2м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Елітна» заввишки 2,2 м з натуральними шишками та білим інеєм на кінчиках хвої. Вона виглядає як справжня лісова ялина, але не осипається і служить багато сезонів. Хвоя за формою й довжиною повторює живу, а гілки обгорнуті плівкою натурального кольору, тому ялинка виглядає живою навіть зблизька. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Элитная» высотой 2,2 м с натуральными шишками и белым инеем на кончиках хвои. Она выглядит как настоящая лесная ель, но не осыпается и служит много сезонов. Хвоя по форме и длине повторяет живую, а ветки обернуты пленкой натурального цвета, поэтому елка выглядит живой даже вблизи. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Елітна</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Натуральні шишки</param>
+        <param name="Кількість гілок, шт:">556</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087130" available="true">
+        <stock_quantity>1</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/elitna-250cm</url>
+        <price_opt>3438</price_opt>
+        <price>4128</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087130_6.jpg</picture>
+        <name_ua_full>Ялинка штучна Елітна з шишками 2,5 м (134092)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Елітна з шишками 2,5 м</name_ua>
+        <name>Елка искусственная Richman Элитная с шишками 2,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Елітна» заввишки 2,5 м з натуральними шишками та білим інеєм на кінчиках хвої. Вона виглядає як справжня лісова ялина, але не осипається і служить багато сезонів. Хвоя за формою й довжиною повторює живу, а гілки обгорнуті плівкою натурального кольору, тому ялинка виглядає живою навіть зблизька. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Элитная» высотой 2,5 м с натуральными шишками и белым инеем на кончиках хвои. Она выглядит как настоящая лесная ель, но не осыпается и служит много сезонов. Хвоя по форме и длине повторяет живую, а ветки обернуты пленкой натурального цвета, поэтому елка выглядит живой даже вблизи. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Елітна</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">150</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Декор:">Натуральні шишки</param>
+        <param name="Кількість гілок, шт:">730</param>
+        <param name="Кількість рядів:">17</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087131" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/zolota-150cm</url>
+        <price_opt>1452</price_opt>
+        <price>1746</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087131.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087131_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087131_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087131_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087131_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен із золотими шишками та перлами 1,5 м (234875)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен із золотими шишками та перлами 1,5 м</name_ua>
+        <name>Елка искусственная Richman Кармен с золотыми шишками и жемчугом 1,5 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 1,5 м із натуральними позолоченими шишками та декоративними перлами. Крона пишна, конічної форми, а золотий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка, довжиною 3–5 см, колір і текстура гілок близькі до справжніх. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 1,5 м с натуральными позолоченными шишками и декоративным жемчугом. Крона пышная, конической формы, а золотой декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая, длиной 3-5 см, цвет и текстура ветвей близки к настоящим. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Золоті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">360</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087132" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/zolota-180cm</url>
+        <price_opt>1914</price_opt>
+        <price>2298</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087132.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087132_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087132_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087132_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087132_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен із золотими шишками та перлами 1,8 м (378192)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен із золотими шишками та перлами 1,8 м</name_ua>
+        <name>Елка искусственная Richman Кармен с золотыми шишками и жемчугом 1,8 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 1,8 м із натуральними позолоченими шишками та декоративними перлами. Крона пишна, конічної форми, а золотий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка, довжиною 3–5 см, колір і текстура гілок близькі до справжніх. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. \Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 1,8 м с натуральными позолоченными шишками и декоративным жемчугом. Крона пышная, конической формы, а золотой декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая, длиной 3-5 см, цвет и текстура ветвей близки к настоящим. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Золоті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">390</param>
+        <param name="Кількість рядів:">13</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087133" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/zolota-200cm</url>
+        <price_opt>2214</price_opt>
+        <price>2658</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087133.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087133_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087133_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087133_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087133_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен із золотими шишками та перлами 2,0 м (670198)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен із золотими шишками та перлами 2,0 м</name_ua>
+        <name>Елка искусственная Richman Кармен с золотыми шишками и жемчугом 2,0 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 2,0 м із натуральними позолоченими шишками та декоративними перлами. Крона пишна, конічної форми, а золотий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка, довжиною 3–5 см, колір і текстура гілок близькі до справжніх. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 2,0 м с натуральными позолоченными шишками и декоративным жемчугом. Крона пышная, конической формы, а золотой декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая, длиной 3-5 см, цвет и текстура ветвей близки к настоящим. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Золоті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">470</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087134" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/zolota-220cm</url>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087134.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087134_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087134_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087134_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087134_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен із золотими шишками та перлами 2,2 м (638294)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен із золотими шишками та перлами 2,2 м</name_ua>
+        <name>Елка искусственная Richman Кармен с золотыми шишками и жемчугом 2,2 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 2,2 м із натуральними позолоченими шишками та декоративними перлами. Крона пишна, конічної форми, а золотий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка, довжиною 3–5 см, колір і текстура гілок близькі до справжніх. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 2,2 м с натуральными позолоченными шишками и декоративным жемчугом. Крона пышная, конической формы, а золотой декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая, длиной 3-5 см, цвет и текстура ветвей близки к настоящим. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">137</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Золоті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">556</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087135" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sribna-150cm</url>
+        <price_opt>1452</price_opt>
+        <price>1746</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087135.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087135_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087135_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087135_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087135_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен зі сріблястими шишками та перлами 1,5 м (981042)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен зі сріблястими шишками та перлами 1,5 м</name_ua>
+        <name>Елка искусственная Richman Кармен с серебристыми шишками и жемчугом 1,5 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 1,5 м зі сріблястими натуральними шишками та декоративними перлами. Крона пишна, конічної форми, а сріблястий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка й за формою повторює справжню ялину. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 1,5 м с серебристыми натуральными шишками и декоративным жемчугом. Крона пышная, конической формы, а серебристый декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая и по форме повторяет настоящую ель. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Сріблясті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">260</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087136" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sribna-180cm</url>
+        <price_opt>1914</price_opt>
+        <price>2298</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087136_6.png</picture>
+        <name_ua_full>Ялинка штучна Кармен зі сріблястими шишками та перлами 1,8 м (204785)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен зі сріблястими шишками та перлами 1,8 м</name_ua>
+        <name>Елка искусственная Richman Кармен с серебристыми шишками и жемчугом 1,8 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 1,8 м зі сріблястими натуральними шишками та декоративними перлами. Крона пишна, конічної форми, а сріблястий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка й за формою повторює справжню ялину. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 1,8 м с серебристыми натуральными шишками и декоративным жемчугом. Крона пышная, конической формы, а серебристый декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая и по форме повторяет настоящую ель. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Сріблясті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">390</param>
+        <param name="Кількість рядів:">13</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087137" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sribna-200cm</url>
+        <price_opt>2214</price_opt>
+        <price>2658</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087137.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087137_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087137_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087137_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087137_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен зі сріблястими шишками та перлами 2,0 м (384206)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен зі сріблястими шишками та перлами 2,0 м</name_ua>
+        <name>Елка искусственная Richman Кармен с серебристыми шишками и жемчугом 2,0 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 2,0 м зі сріблястими натуральними шишками та декоративними перлами. Крона пишна, конічної форми, а сріблястий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка й за формою повторює справжню ялину. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 2,0 м с серебристыми натуральными шишками и декоративным жемчугом. Крона пышная, конической формы, а серебристый декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая и по форме повторяет настоящую ель. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Сріблясті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">470</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087138" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sribna-220cm</url>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087138.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087138_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087138_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087138_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087138_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен зі сріблястими шишками та перлами 2,2 м (129504)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен зі сріблястими шишками та перлами 2,2 м</name_ua>
+        <name>Елка искусственная Richman Кармен с серебристыми шишками и жемчугом 2,2 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 2,2 м зі сріблястими натуральними шишками та декоративними перлами. Крона пишна, конічної форми, а сріблястий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка й за формою повторює справжню ялину. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 2,2 м с серебристыми натуральными шишками и декоративным жемчугом. Крона пышная, конической формы, а серебристый декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая и по форме повторяет настоящую ель. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">137</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Сріблясті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">556</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087139" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sribna-250cm</url>
+        <price_opt>3564</price_opt>
+        <price>4278</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087139.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087139_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087139_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087139_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087139_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Кармен зі сріблястими шишками та перлами 2,5 м (236481)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Кармен зі сріблястими шишками та перлами 2,5 м</name_ua>
+        <name>Елка искусственная Richman Кармен с серебристыми шишками и жемчугом 2,5 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Кармен» заввишки 2,5 м зі сріблястими натуральними шишками та декоративними перлами. Крона пишна, конічної форми, а сріблястий декор робить ялинку святковою ще до того, як ви повісите першу іграшку. Хвоя м'яка й за формою повторює справжню ялину. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «Кармен» высотой 2,5 м с серебристыми натуральными шишками и декоративным жемчугом. Крона пышная, конической формы, а серебристый декор делает елку праздничной еще до того, как вы повесите первую игрушку. Хвоя мягкая и по форме повторяет настоящую ель. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">150</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Сріблясті шишки, декоративні перли</param>
+        <param name="Кількість гілок, шт:">730</param>
+        <param name="Кількість рядів:">17</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087140" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=98</url>
+        <price_opt>1452</price_opt>
+        <price>1746</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087140.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087140_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087140_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087140_4.jpg</picture>
+        <name_ua_full>Ялинка штучна Софія з шишками та калиною 1,5 м (708010)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Софія з шишками та калиною 1,5 м</name_ua>
+        <name>Елка искусственная Richman София с шишками и калиной 1,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Софія» заввишки 1,5 м з червоними натуральними шишками та ягодами калини. Крона пишна, конічної форми, а яскравий декор робить її готовою святковою композицією навіть без іграшок. Стовбур прямий, тому ялинку зручно збирати й зберігати. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з двох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «София» высотой 1,5 м с красными натуральными шишками и ягодами калины. Крона пышная, конической формы, а яркий декор делает ее готовой праздничной композицией даже без игрушек. Ствол прямой, поэтому елку удобно собирать и хранить. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из двух частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Софія</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Червоні шишки, ягоди калини</param>
+        <param name="Кількість гілок, шт:">260</param>
+        <param name="Кількість рядів:">10</param>
+        <param name="Кількість частин:">2</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087141" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sofiya-180cm</url>
+        <price_opt>1914</price_opt>
+        <price>2298</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087141.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087141_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087141_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087141_4.jpg</picture>
+        <name_ua_full>Ялинка штучна Софія з шишками та калиною 1,8 м (839651)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Софія з шишками та калиною 1,8 м</name_ua>
+        <name>Елка искусственная Richman София с шишками и калиной 1,8м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Софія» заввишки 1,8 м з червоними натуральними шишками та ягодами калини. Крона пишна, конічної форми, а яскравий декор робить її готовою святковою композицією навіть без іграшок. Стовбур прямий, тому ялинку зручно збирати й зберігати. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «София» высотой 1,8 м с красными натуральными шишками и ягодами калины. Крона пышная, конической формы, а яркий декор делает ее готовой праздничной композицией даже без игрушек. Ствол прямой, поэтому елку удобно собирать и хранить. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Софія</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Червоні шишки, ягоди калини</param>
+        <param name="Кількість гілок, шт:">390</param>
+        <param name="Кількість рядів:">13</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087142" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sofiya-200cm</url>
+        <price_opt>2214</price_opt>
+        <price>2658</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142_4.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142_5.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087142_6.png</picture>
+        <name_ua_full>Ялинка штучна Софія з шишками та калиною 2,0 м (304657)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Софія з шишками та калиною 2,0 м</name_ua>
+        <name>Елка искусственная Richman София с шишками и калиной 2,0 м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Софія» заввишки 2,0 м з червоними натуральними шишками та ягодами калини. Крона пишна, конічної форми, а яскравий декор робить її готовою святковою композицією навіть без іграшок. Стовбур прямий, тому ялинку зручно збирати й зберігати. Висота 2,0 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «София» высотой 2,0 м с красными натуральными шишками и ягодами калины. Крона пышная, конической формы, а яркий декор делает ее готовой праздничной композицией даже без игрушек. Ствол прямой, поэтому елку удобно собирать и хранить. Высота 2,0 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Софія</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">200</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Червоні шишки, ягоди калини</param>
+        <param name="Кількість гілок, шт:">470</param>
+        <param name="Кількість рядів:">14</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087143" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sofiya-220cm</url>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087143.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087143_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087143_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087143_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087143_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Софія з шишками та калиною 2,2 м (765049)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Софія з шишками та калиною 2,2 м</name_ua>
+        <name>Елка искусственная Richman София с шишками и калиной 2,2м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Софія» заввишки 2,2 м з червоними натуральними шишками та ягодами калини. Крона пишна, конічної форми, а яскравий декор робить її готовою святковою композицією навіть без іграшок. Стовбур прямий, тому ялинку зручно збирати й зберігати. Висота 2,2 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «София» высотой 2,2 м с красными натуральными шишками и ягодами калины. Крона пышная, конической формы, а яркий декор делает ее готовой праздничной композицией даже без игрушек. Ствол прямой, поэтому елку удобно собирать и хранить. Высота 2,2 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Софія</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">220</param>
+        <param name="Діаметр нижнього ярусу, см:">137</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Червоні шишки, ягоди калини</param>
+        <param name="Кількість гілок, шт:">556</param>
+        <param name="Кількість рядів:">15</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087144" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/sofiya-250cm</url>
+        <price_opt>3564</price_opt>
+        <price>4278</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087144.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087144_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087144_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087144_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087144_5.jpg</picture>
+        <name_ua_full>Ялинка штучна Софія з шишками та калиною 2,5 м (910283)</name_ua_full>
+        <name_ua>Ялинка штучна Richman Софія з шишками та калиною 2,5 м</name_ua>
+        <name>Елка искусственная Richman София с шишками и калиной 2,5м</name>
+        <description_ua><![CDATA[Штучна ялинка RICHMAN «Софія» заввишки 2,5 м з червоними натуральними шишками та ягодами калини. Крона пишна, конічної форми, а яскравий декор робить її готовою святковою композицією навіть без іграшок. Стовбур прямий, тому ялинку зручно збирати й зберігати. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Ялинка виготовлена з безпечного ПВХ без запаху. Хвоя м'яка на дотик, не мнеться й не осипається, а гнучкі гілочки легко розправити й надати кроні потрібної форми. Ялинка розбірна, складається з трьох частин, підставка в комплекті. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Искусственная елка RICHMAN «София» высотой 2,5 м с красными натуральными шишками и ягодами калины. Крона пышная, конической формы, а яркий декор делает ее готовой праздничной композицией даже без игрушек. Ствол прямой, поэтому елку удобно собирать и хранить. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Елка изготовлена ​​из безопасного ПВХ без запаха. Хвоя мягкая на ощупь не мнется и не осыпается, а гибкие веточки легко расправить и придать кроне нужной формы. Елка разборная, состоит из трех частей, подставка в комплекте. Поставляется в коробке.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Софія</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">150</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Червоні шишки, ягоди калини</param>
+        <param name="Кількість гілок, шт:">730</param>
+        <param name="Кількість рядів:">17</param>
+        <param name="Кількість частин:">3</param>
+        <param name="Підставка:">В комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087145" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/g-karpatska-2-8-m</url>
+        <price_opt>618</price_opt>
+        <price>744</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087145.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087145_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087145_3.jpg</picture>
+        <name_ua_full>Гірлянда хвойна Карпатська 2,9 м (768023)</name_ua_full>
+        <name_ua>Гірлянда хвойна Richman Карпатська 2,9 м</name_ua>
+        <name>Гирлянда хвойная Richman Карпатская 2,9 м</name>
+        <description_ua><![CDATA[Хвойна гірлянда RICHMAN «Карпатська» завдовжки 2,9 м із засніженими кінчиками та темно-зеленою хвоєю біля основи. Діаметр у розправленому вигляді близько 30 см, у гірлянді 140 гілок у 35 рядів. Хвоя виготовлена з ПВХ без запаху і не осипається. Основа з металевого дроту дозволяє вигнути гірлянду й надати їй потрібної форми. Гірлянду кріплять над вікном чи дверима, на камін, сходові поручні або балкон, її можна використовувати багато сезонів. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Хвойная гирлянда RICHMAN «Карпатская» протяженностью 2,9 м с заснеженными кончиками и темно-зеленой хвоей у основания. Диаметр в расправленном виде около 30 см, в гирлянде 140 веток в 35 рядов. Хвоя изготовлена ​​из ПВХ без запаха и не осыпается. Основание из металлической проволоки позволяет изогнуть гирлянду и придать ей нужную форму. Гирлянду укрепляют над окном или дверью, на камин, лестничные перила или балкон, ее можно использовать много сезонов. Поставляется в коробке.]]></description>
+        <param name="Тип:">Хвойна гірлянда</param>
+        <param name="Модель:">Карпатська</param>
+        <param name="Довжина, см:">290</param>
+        <param name="Діаметр у розправленому вигляді, см:">30</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Колір хвої:">Зелений із засніженими кінчиками</param>
+        <param name="Декор:">Засніжені кінчики, без декору</param>
+        <param name="Основа:">Металевий дріт</param>
+        <param name="Кількість гілок, шт:">140</param>
+        <param name="Кількість рядів:">35</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087146" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/g-kazka-2-8-m</url>
+        <price_opt>534</price_opt>
+        <price>642</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087146.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087146_2.jpg</picture>
+        <name_ua_full>Гірлянда хвойна Казка 2,9 м (294517)</name_ua_full>
+        <name_ua>Гірлянда хвойна Richman Казка 2,9 м</name_ua>
+        <name>Гирлянда хвойная Richman Сказка 2,9 м</name>
+        <description_ua><![CDATA[Хвойна гірлянда RICHMAN «Казка» завдовжки 2,9 м із густою зеленою хвоєю, у тон однойменній ялинці. Діаметр у розправленому вигляді близько 30 см. Гірлянда без декору, тож її легко доповнити власними прикрасами. Хвоя виготовлена з ПВХ без запаху і не осипається. Основа з металевого дроту дозволяє вигнути гірлянду й надати їй потрібної форми. Гірлянду кріплять над вікном чи дверима, на камін, сходові поручні або балкон, її можна використовувати багато сезонів. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Хвойная гирлянда RICHMAN «Сказка» длиной 2,9 м с густой зеленой хвоей в тон одноименной елки. Диаметр в расправленном виде около 30 см. Гирлянда без декора и ее легко дополнить собственными украшениями. Хвоя изготовлена ​​из ПВХ без запаха и не осыпается. Основание из металлической проволоки позволяет изогнуть гирлянду и придать ей нужную форму. Гирлянду укрепляют над окном или дверью, на камин, лестничные перила или балкон, ее можно использовать много сезонов. Поставляется в коробке.]]></description>
+        <param name="Тип:">Хвойна гірлянда</param>
+        <param name="Модель:">Казка</param>
+        <param name="Довжина, см:">290</param>
+        <param name="Діаметр у розправленому вигляді, см:">30</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Декор:">Без декору</param>
+        <param name="Основа:">Металевий дріт</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087147" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/g-zoloto-2-8-m</url>
+        <price_opt>768</price_opt>
+        <price>924</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087147.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087147_2.jpg</picture>
+        <name_ua_full>Гірлянда хвойна Кармен із золотими шишками та перлами 2,9 м (183492)</name_ua_full>
+        <name_ua>Гірлянда хвойна Richman Кармен із золотими шишками та перлами 2,9 м</name_ua>
+        <name>Гирлянда хвойная Richman Кармен с золотыми шишками и жемчугом 2,9 м</name>
+        <description_ua><![CDATA[Хвойна гірлянда RICHMAN «Кармен» завдовжки 2,9 м, уже прикрашена золотими шишками та перлами. Хвоя темно-зелена біля основи із засніженими кінчиками. Діаметр у розправленому вигляді близько 30 см, у гірлянді 148 гілок у 37 рядів. Хвоя виготовлена з ПВХ без запаху і не осипається. Основа з металевого дроту дозволяє вигнути гірлянду й надати їй потрібної форми. Гірлянду кріплять над вікном чи дверима, на камін, сходові поручні або балкон, її можна використовувати багато сезонів. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Хвойная гирлянда RICHMAN «Кармен» длиной 2,9 м уже украшена золотыми шишками и жемчугом. Хвоя темно-зеленая у основания с заснеженными кончиками. Диаметр в расправленном виде около 30 см, в гирлянде 148 ветвей в 37 рядов. Хвоя изготовлена ​​из ПВХ без запаха и не осыпается. Основание из металлической проволоки позволяет изогнуть гирлянду и придать ей нужную форму. Гирлянду укрепляют над окном или дверью, на камин, лестничные перила или балкон, ее можно использовать много сезонов. Поставляется в коробке.]]></description>
+        <param name="Тип:">Хвойна гірлянда</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Довжина, см:">290</param>
+        <param name="Діаметр у розправленому вигляді, см:">30</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Колір хвої:">Зелений із засніженими кінчиками</param>
+        <param name="Декор:">Золоті шишки (10 шт), перли (9 шт)</param>
+        <param name="Основа:">Металевий дріт</param>
+        <param name="Кількість гілок, шт:">148</param>
+        <param name="Кількість рядів:">37</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087148" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/g-sriblo-2-8-m</url>
+        <price_opt>768</price_opt>
+        <price>924</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087148.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087148_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087148_3.jpg</picture>
+        <name_ua_full>Гірлянда хвойна Кармен зі сріблястими шишками та перлами 2,9 м (371586)</name_ua_full>
+        <name_ua>Гірлянда хвойна Richman Кармен зі сріблястими шишками та перлами 2,9 м</name_ua>
+        <name>Гирлянда хвойная Richman Кармен с серебристыми шишками и жемчугом 2,9 м</name>
+        <description_ua><![CDATA[Хвойна гірлянда RICHMAN «Кармен» завдовжки 2,9 м, уже прикрашена сріблястими шишками та перлами. Хвоя темно-зелена біля основи із засніженими кінчиками. Діаметр у розправленому вигляді близько 30 см, у гірлянді 148 гілок у 37 рядів. Хвоя виготовлена з ПВХ без запаху і не осипається. Основа з металевого дроту дозволяє вигнути гірлянду й надати їй потрібної форми. Гірлянду кріплять над вікном чи дверима, на камін, сходові поручні або балкон, її можна використовувати багато сезонів. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Хвойная гирлянда RICHMAN «Кармен» длиной 2,9 м уже украшена серебристыми шишками и жемчугом. Хвоя темно-зеленая у основания с заснеженными кончиками. Диаметр в расправленном виде около 30 см, в гирлянде 148 ветвей в 37 рядов. Хвоя изготовлена ​​из ПВХ без запаха и не осыпается. Основание из металлической проволоки позволяет изогнуть гирлянду и придать ей нужную форму. Гирлянду укрепляют над окном или дверью, на камин, лестничные перила или балкон, ее можно использовать много сезонов. Поставляется в коробке.]]></description>
+        <param name="Тип:">Хвойна гірлянда</param>
+        <param name="Модель:">Кармен</param>
+        <param name="Довжина, см:">290</param>
+        <param name="Діаметр у розправленому вигляді, см:">30</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Колір хвої:">Зелений із засніженими кінчиками</param>
+        <param name="Декор:">Сріблясті шишки (10 шт), перли (9 шт)</param>
+        <param name="Основа:">Металевий дріт</param>
+        <param name="Кількість гілок, шт:">148</param>
+        <param name="Кількість рядів:">37</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087149" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/g-sofia-2-8-m</url>
+        <price_opt>768</price_opt>
+        <price>924</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087149.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087149_2.jpg</picture>
+        <name_ua_full>Гірлянда хвойна Софія з шишками та калиною 2,9 м (509674)</name_ua_full>
+        <name_ua>Гірлянда хвойна Richman Софія з шишками та калиною 2,9 м</name_ua>
+        <name>Гирлянда хвойная Richman София с шишками и калиной 2,9 м</name>
+        <description_ua><![CDATA[Хвойна гірлянда RICHMAN «Софія» завдовжки 2,9 м, уже прикрашена шишками та ягодами калини, у тон однойменній ялинці. Хвоя темно-зелена біля основи із засніженими кінчиками. Діаметр у розправленому вигляді близько 30 см, у гірлянді 148 гілок у 37 рядів. Хвоя виготовлена з ПВХ без запаху і не осипається. Основа з металевого дроту дозволяє вигнути гірлянду й надати їй потрібної форми. Гірлянду кріплять над вікном чи дверима, на камін, сходові поручні або балкон, її можна використовувати багато сезонів. Постачається в коробці.]]></description_ua>
+        <description><![CDATA[Хвойная гирлянда RICHMAN «София» длиной 2,9 м уже украшена шишками и ягодами калины, в тон одноименной елке. Хвоя темно-зеленая у основания с заснеженными кончиками. Диаметр в расправленном виде около 30 см, в гирлянде 148 ветвей в 37 рядов. Хвоя изготовлена ​​из ПВХ без запаха и не осыпается. Основание из металлической проволоки позволяет изогнуть гирлянду и придать ей нужную форму. Гирлянду укрепляют над окном или дверью, на камин, лестничные перила или балкон, ее можно использовать много сезонов. Поставляется в коробке.]]></description>
+        <param name="Тип:">Хвойна гірлянда</param>
+        <param name="Модель:">Софія</param>
+        <param name="Довжина, см:">290</param>
+        <param name="Діаметр у розправленому вигляді, см:">30</param>
+        <param name="Матеріал хвої:">ПВХ</param>
+        <param name="Колір хвої:">Зелений із засніженими кінчиками</param>
+        <param name="Декор:">Шишки та ягоди калини</param>
+        <param name="Основа:">Металевий дріт</param>
+        <param name="Кількість гілок, шт:">148</param>
+        <param name="Кількість рядів:">37</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087150" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=128</url>
+        <price_opt>2418</price_opt>
+        <price>2904</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087150.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087150_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087150_3.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Смерека 1,5 м (582904)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Смерека 1,5 м</name_ua>
+        <name>Елка искусственная литая Richman Смерека 1,5 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Смерека» заввишки 1,5 м, схожа на справжню карпатську смереку. Гілки розходяться широкими ярусами з повітрям між ними, а хвоя має природний зелений колір зі світлішими кінчиками, як у молодих пагонів. На ярусах зручно розвішувати великі іграшки, а гірлянда рівномірно підсвічує ялинку зсередини. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Смерека» высотой 1,5 м, похожа на настоящую карпатскую ель. Ветви расходятся широкими ярусами с воздухом между ними, а хвоя имеет естественный зеленый цвет со более светлыми кончиками, как у молодых побегов. На ярусах удобно развешивать большие игрушки, а гирлянда равномерно подсвечивает елку изнутри. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Смерека</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">85</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087151" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=131</url>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087151.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087151_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087151_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087151_4.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Смерека 1,8 м (890124)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Смерека 1,8 м</name_ua>
+        <name>Елка искусственная литая Richman Смерека 1,8 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Смерека» заввишки 1,8 м, схожа на справжню карпатську смереку. Гілки розходяться широкими ярусами з повітрям між ними, а хвоя має природний зелений колір зі світлішими кінчиками, як у молодих пагонів. На ярусах зручно розвішувати великі іграшки, а гірлянда рівномірно підсвічує ялинку зсередини. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Смерека» высотой 1,8 м, похожа на настоящую карпатскую ель. Ветви расходятся широкими ярусами с воздухом между ними, а хвоя имеет естественный зеленый цвет со более светлыми кончиками, как у молодых побегов. На ярусах удобно развешивать большие игрушки, а гирлянда равномерно подсвечивает елку изнутри. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Смерека</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">85</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087152" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=130</url>
+        <price_opt>4830</price_opt>
+        <price>5796</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087152.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087152_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087152_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087152_4.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Смерека 2,1 м (274015)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Смерека 2,1 м</name_ua>
+        <name>Елка искусственная литая Richman Смерека 2,1 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Смерека» заввишки 2,1 м, схожа на справжню карпатську смереку. Гілки розходяться широкими ярусами з повітрям між ними, а хвоя має природний зелений колір зі світлішими кінчиками, як у молодих пагонів. На ярусах зручно розвішувати великі іграшки, а гірлянда рівномірно підсвічує ялинку зсередини. Висота 2,1 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Смерека» высотой 2,1 м, похожа на настоящую карпатскую ель. Ветви расходятся широкими ярусами с воздухом между ними, а хвоя имеет естественный зеленый цвет со более светлыми кончиками, как у молодых побегов. На ярусах удобно развешивать большие игрушки, а гирлянда равномерно подсвечивает елку изнутри. Высота 2,1 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Смерека</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">210</param>
+        <param name="Діаметр нижнього ярусу, см:">95</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087153" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=129</url>
+        <price_opt>0</price_opt>
+        <price>0</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087153.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087153_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087153_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087153_4.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Смерека 2,3 м (000-123478)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Смерека 2,3 м</name_ua>
+        <name>Елка искусственная литая Richman Смерека 2,3 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Смерека» заввишки 2,3 м, схожа на справжню карпатську смереку. Гілки розходяться широкими ярусами з повітрям між ними, а хвоя має природний зелений колір зі світлішими кінчиками, як у молодих пагонів. На ярусах зручно розвішувати великі іграшки, а гірлянда рівномірно підсвічує ялинку зсередини. Висота 2,3 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Смерека» высотой 2,3 м, похожа на настоящую карпатскую ель. Ветви расходятся широкими ярусами с воздухом между ними, а хвоя имеет естественный зеленый цвет со более светлыми кончиками, как у молодых побегов. На ярусах удобно развешивать большие игрушки, а гирлянда равномерно подсвечивает елку изнутри. Высота 2,3 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Смерека</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">230</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087154" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=106</url>
+        <price_opt>9276</price_opt>
+        <price>11136</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087154.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087154_2.png</picture>
+        <name_ua_full>Ялинка штучна лита Смерека 2,5 м (904163)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Смерека 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Смерека 2,5 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Смерека» заввишки 2,5 м, схожа на справжню карпатську смереку. Гілки розходяться широкими ярусами з повітрям між ними, а хвоя має природний зелений колір зі світлішими кінчиками, як у молодих пагонів. На ярусах зручно розвішувати великі іграшки, а гірлянда рівномірно підсвічує ялинку зсередини. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Смерека» высотой 2,5 м, похожа на настоящую карпатскую ель. Ветви расходятся широкими ярусами с воздухом между ними, а хвоя имеет естественный зеленый цвет со более светлыми кончиками, как у молодых побегов. На ярусах удобно развешивать большие игрушки, а гирлянда равномерно подсвечивает елку изнутри. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Смерека</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">135</param>
+        <param name="Колір хвої:">Зелений</param>
+        <param name="Кількість ярусів:">21</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087155" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=107</url>
+        <price_opt>2940</price_opt>
+        <price>3528</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087155.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087155_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087155_3.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял зелена 1,5 м (408351)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял зелена 1,5 м</name_ua>
+        <name>Елка искусственная литая Richman Роял зеленая 1,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял зелена» заввишки 1,5 м з густою насиченою темно-зеленою хвоєю. На гілочках видно світлі стебла, як у натурального дерева, тому ялинку важко відрізнити від справжньої навіть зблизька. Крона пишна, конічної форми, гілки лежать щільними рівними ярусами від низу до верхівки. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял зеленая» высотой 1,5 м с густой насыщенной темно-зеленой хвоей. На веточках видны светлые стебли, как у натурального дерева, поэтому елку трудно отличить от настоящей даже вблизи. Крона пышная, конической формы, ветви лежат плотными ровными ярусами снизу до верхушки. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Темно-зелений</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087156" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=105</url>
+        <price_opt>4188</price_opt>
+        <price>5028</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087156.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087156_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087156_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087156_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял зелена 1,8 м (918204)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял зелена 1,8 м</name_ua>
+        <name>Елка искусственная литая Richman Роял зеленая 1,8м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял зелена» заввишки 1,8 м з густою насиченою темно-зеленою хвоєю. На гілочках видно світлі стебла, як у натурального дерева, тому ялинку важко відрізнити від справжньої навіть зблизька. Крона пишна, конічної форми, гілки лежать щільними рівними ярусами від низу до верхівки. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял зеленая» высотой 1,8 м с густой насыщенной темно-зеленой хвоей. На веточках видны светлые стебли, как у натурального дерева, поэтому елку трудно отличить от настоящей даже вблизи. Крона пышная, конической формы, ветви лежат плотными ровными ярусами снизу до верхушки. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Темно-зелений</param>
+        <param name="Кількість ярусів:">19</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087157" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=108</url>
+        <price_opt>5628</price_opt>
+        <price>6756</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087157.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087157_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087157_3.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял зелена 2,1 м (305964)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял зелена 2,1 м</name_ua>
+        <name>Елка искусственная литая Richman Роял зеленая 2,1м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял зелена» заввишки 2,1 м з густою насиченою темно-зеленою хвоєю. На гілочках видно світлі стебла, як у натурального дерева, тому ялинку важко відрізнити від справжньої навіть зблизька. Крона пишна, конічної форми, гілки лежать щільними рівними ярусами від низу до верхівки. Висота 2,1 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял зеленая» высотой 2,1 м с густой насыщенной темно-зеленой хвоей. На веточках видны светлые стебли, как у натурального дерева, поэтому елку трудно отличить от настоящей даже вблизи. Крона пышная, конической формы, ветви лежат плотными ровными ярусами снизу до верхушки. Высота 2,1 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">210</param>
+        <param name="Діаметр нижнього ярусу, см:">138</param>
+        <param name="Колір хвої:">Темно-зелений</param>
+        <param name="Кількість ярусів:">20</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087158" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=100</url>
+        <price_opt>6942</price_opt>
+        <price>8334</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158_5.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087158_6.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял зелена 2,3 м (219843)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял зелена 2,3 м</name_ua>
+        <name>Елка искусственная литая Richman Роял зеленая 2,3м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял зелена» заввишки 2,3 м з густою насиченою темно-зеленою хвоєю. На гілочках видно світлі стебла, як у натурального дерева, тому ялинку важко відрізнити від справжньої навіть зблизька. Крона пишна, конічної форми, гілки лежать щільними рівними ярусами від низу до верхівки. Висота 2,3 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял зеленая» высотой 2,3 м с густой насыщенной темно-зеленой хвоей. На веточках видны светлые стебли, как у натурального дерева, поэтому елку трудно отличить от настоящей даже вблизи. Крона пышная, конической формы, ветви лежат плотными ровными ярусами снизу до верхушки. Высота 2,3 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">230</param>
+        <param name="Діаметр нижнього ярусу, см:">148</param>
+        <param name="Колір хвої:">Темно-зелений</param>
+        <param name="Кількість ярусів:">22</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087159" available="true">
+        <stock_quantity>1</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=109</url>
+        <price_opt>10074</price_opt>
+        <price>12090</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087159.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087159_2.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял зелена 2,5 м (892130)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял зелена 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Роял зеленая 2,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял зелена» заввишки 2,5 м з густою насиченою темно-зеленою хвоєю. На гілочках видно світлі стебла, як у натурального дерева, тому ялинку важко відрізнити від справжньої навіть зблизька. Крона пишна, конічної форми, гілки лежать щільними рівними ярусами від низу до верхівки. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял зеленая» высотой 2,5 м с густой насыщенной темно-зеленой хвоей. На веточках видны светлые стебли, как у натурального дерева, поэтому елку трудно отличить от настоящей даже вблизи. Крона пышная, конической формы, ветви лежат плотными ровными ярусами снизу до верхушки. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">158</param>
+        <param name="Колір хвої:">Темно-зелений</param>
+        <param name="Кількість ярусів:">24</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087160" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=119</url>
+        <price_opt>2940</price_opt>
+        <price>3528</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087160.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087160_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087160_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087160_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087160_5.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял блакитна 1,5 м (541203)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял блакитна 1,5 м</name_ua>
+        <name>Елка искусственная литая Richman Роял голубая 1,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял блакитна» заввишки 1,5 м у природному сріблясто-блакитному кольорі, як у справжньої блакитної ялини. Такий відтінок добре поєднується з білими, срібними та золотими прикрасами. Крона дуже пишна й густа, конічної форми, гілки розташовані щільними ярусами, тож ялинка виглядає повною вже без декору. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял голубая» высотой 1,5 м в природном серебристо-голубом цвете, как у настоящей голубой ели. Такой цвет хорошо сочетается с белыми, серебряными и золотыми украшениями. Крона очень пышная и густая, конической формы, ветки расположены плотными ярусами, так что елка выглядит полной уже без декора. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">100</param>
+        <param name="Колір хвої:">Сріблясто-блакитний</param>
+        <param name="Кількість ярусів:">14</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087161" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=99</url>
+        <price_opt>4188</price_opt>
+        <price>5028</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087161.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087161_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087161_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087161_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял блакитна 1,8 м (764812)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял блакитна 1,8 м</name_ua>
+        <name>Елка искусственная литая Richman Роял голубая 1,8м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял блакитна» заввишки 1,8 м у природному сріблясто-блакитному кольорі, як у справжньої блакитної ялини. Такий відтінок добре поєднується з білими, срібними та золотими прикрасами. Крона дуже пишна й густа, конічної форми, гілки розташовані щільними ярусами, тож ялинка виглядає повною вже без декору. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял голубая» высотой 1,8 м в природном серебристо-голубом цвете, как у настоящей голубой ели. Такой цвет хорошо сочетается с белыми, серебряными и золотыми украшениями. Крона очень пышная и густая, конической формы, ветки расположены плотными ярусами, так что елка выглядит полной уже без декора. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Сріблясто-блакитний</param>
+        <param name="Кількість ярусів:">19</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087162" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=122</url>
+        <price_opt>10074</price_opt>
+        <price>12090</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087162.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087162_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087162_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087162_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087162_5.png</picture>
+        <name_ua_full>Ялинка штучна лита Роял блакитна 2,5 м (972456)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Роял блакитна 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Роял голубая 2,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Роял блакитна» заввишки 2,5 м у природному сріблясто-блакитному кольорі, як у справжньої блакитної ялини. Такий відтінок добре поєднується з білими, срібними та золотими прикрасами. Крона дуже пишна й густа, конічної форми, гілки розташовані щільними ярусами, тож ялинка виглядає повною вже без декору. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Роял голубая» высотой 2,5 м в природном серебристо-голубом цвете, как у настоящей голубой ели. Такой цвет хорошо сочетается с белыми, серебряными и золотыми украшениями. Крона очень пышная и густая, конической формы, ветки расположены плотными ярусами, так что елка выглядит полной уже без декора. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Роял</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">158</param>
+        <param name="Колір хвої:">Сріблясто-блакитний</param>
+        <param name="Кількість ярусів:">24</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087163" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=126</url>
+        <price_opt>0</price_opt>
+        <price>0</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087163.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087163_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087163_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087163_4.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з салатовими кінчиками 2,3 м (24613)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з салатовими кінчиками 2,3 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с салатовыми кончиками 2,3м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 2,3 м із салатовими кінчиками хвої, схожими на свіжі молоді пагони. Крона пишна, конічної форми, гілки лежать рівними щільними ярусами від низу до верхівки. Світлі кінчики роблять ялинку живою та яскравою, особливо в теплому світлі гірлянди. Висота 2,3 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 2,3 м с салатовыми кончиками хвои, похожими на свежие молодые побеги. Крона пышная, конической формы, ветви лежат ровными плотными ярусами снизу до верхушки. Светлые кончики делают елку живой и яркой, особенно в теплом свете гирлянды. Высота 2,3 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">230</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений з салатовими кінчиками</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087164" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=127</url>
+        <price_opt>10242</price_opt>
+        <price>12294</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087164.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087164_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087164_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087164_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з салатовими кінчиками 2,5 м (730159)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з салатовими кінчиками 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с салатовыми кончиками 2,5 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 2,5 м із салатовими кінчиками хвої, схожими на свіжі молоді пагони. Крона пишна, конічної форми, гілки лежать рівними щільними ярусами від низу до верхівки. Світлі кінчики роблять ялинку живою та яскравою, особливо в теплому світлі гірлянди. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 2,5 м с салатовыми кончиками хвои, похожими на свежие молодые побеги. Крона пышная, конической формы, ветви лежат ровными плотными ярусами снизу до верхушки. Светлые кончики делают елку живой и яркой, особенно в теплом свете гирлянды. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений з салатовими кінчиками</param>
+        <param name="Кількість ярусів:">22</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087165" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=115</url>
+        <price_opt>3264</price_opt>
+        <price>3918</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087165.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087165_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087165_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087165_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з білими кінчиками 1,5 м (408956)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з білими кінчиками 1,5 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с белыми кончиками 1,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 1,5 м з білими кінчиками хвої, ніби на гілки щойно ліг легкий перший сніг. Зелена хвоя лишається видною, тому ялинка має зимовий вигляд, але не виглядає повністю засніженою. Гарно поєднується зі срібними, білими, золотими та червоними прикрасами. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 1,5 м с белыми кончиками хвои, будто на ветки только что лег легкий первый снег. Зеленая хвоя остается видна, поэтому елка имеет зимний вид, но не выглядит полностью заснеженной. Прекрасно сочетается с серебряными, белыми, золотыми и красными украшениями. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">85</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087166" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=117</url>
+        <price_opt>6300</price_opt>
+        <price>7560</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087166.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087166_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087166_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087166_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з білими кінчиками 2,1 м (720468)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з білими кінчиками 2,1 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с белыми кончиками 2,1 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 2,1 м з білими кінчиками хвої, ніби на гілки щойно ліг легкий перший сніг. Зелена хвоя лишається видною, тому ялинка має зимовий вигляд, але не виглядає повністю засніженою. Гарно поєднується зі срібними, білими, золотими та червоними прикрасами. Висота 2,1 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 2,1 м с белыми кончиками хвои, будто на ветки только что лег легкий первый снег. Зеленая хвоя остается видна, поэтому елка имеет зимний вид, но не выглядит полностью заснеженной. Прекрасно сочетается с серебряными, белыми, золотыми и красными украшениями. Высота 2,1 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">210</param>
+        <param name="Діаметр нижнього ярусу, см:">95</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087167" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=103</url>
+        <price_opt>7428</price_opt>
+        <price>8916</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087167.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087167_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087167_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087167_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087167_5.png</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з білими кінчиками 2,3 м (968147)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з білими кінчиками 2,3 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с белыми кончиками 2,3м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 2,3 м з білими кінчиками хвої, ніби на гілки щойно ліг легкий перший сніг. Зелена хвоя лишається видною, тому ялинка має зимовий вигляд, але не виглядає повністю засніженою. Гарно поєднується зі срібними, білими, золотими та червоними прикрасами. Висота 2,3 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 2,3 м с белыми кончиками хвои, будто на ветки только что лег легкий первый снег. Зеленая хвоя остается видна, поэтому елка имеет зимний вид, но не выглядит полностью заснеженной. Прекрасно сочетается с серебряными, белыми, золотыми и красными украшениями. Высота 2,3 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">230</param>
+        <param name="Діаметр нижнього ярусу, см:">115</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087168" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=118</url>
+        <price_opt>10242</price_opt>
+        <price>12294</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087168.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087168_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087168_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087168_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Бельгійська з білими кінчиками 2,5 м (215604)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Бельгійська з білими кінчиками 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Бельгийская с белыми кончиками 2,5 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Бельгійська» заввишки 2,5 м з білими кінчиками хвої, ніби на гілки щойно ліг легкий перший сніг. Зелена хвоя лишається видною, тому ялинка має зимовий вигляд, але не виглядає повністю засніженою. Гарно поєднується зі срібними, білими, золотими та червоними прикрасами. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Бельгийская» высотой 2,5 м с белыми кончиками хвои, будто на ветки только что лег легкий первый снег. Зеленая хвоя остается видна, поэтому елка имеет зимний вид, но не выглядит полностью заснеженной. Прекрасно сочетается с серебряными, белыми, золотыми и красными украшениями. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Бельгійська</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">125</param>
+        <param name="Колір хвої:">Зелений з білими кінчиками</param>
+        <param name="Кількість ярусів:">22</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087169" available="false">
+        <stock_quantity>0</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=111</url>
+        <price_opt>3942</price_opt>
+        <price>4734</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087169.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087169_2.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087169_3.jpg</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087169_4.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Засніжена 1,5 м (439520)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Засніжена 1,5 м</name_ua>
+        <name>Елка искусственная литая Richman Заснеженная 1,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Засніжена» заввишки 1,5 м виглядає так, ніби її щойно принесли із зимового лісу. Гілки густо вкриті білим «снігом», з-під якого подекуди проглядає зелена хвоя. Ялинка святкова вже без декору, а з теплою гірляндою створює атмосферу зимової казки. Особливо гарно пасує до світлих і скандинавських інтер'єрів. Висота 1,5 м добре підходить для квартири, невеликої вітальні, дитячої кімнати чи офісу. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Заснеженная» высотой 1,5 м выглядит так, будто ее только что принесли из зимнего леса. Ветви густо покрыты белым «снежом», из-под которого кое-где просматривается зеленая хвоя. Елка праздничная уже без декора, а с теплой гирляндой создает атмосферу зимней сказки. Особенно хорошо подходит светлым и скандинавским интерьерам. Высота 1,5м хорошо подходит для квартиры, небольшой гостиной, детской комнаты или офиса. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Засніжена</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">150</param>
+        <param name="Діаметр нижнього ярусу, см:">108</param>
+        <param name="Колір хвої:">Білий (засніжений)</param>
+        <param name="Кількість ярусів:">16</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087170" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=101</url>
+        <price_opt>5376</price_opt>
+        <price>6456</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170_5.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087170_6.png</picture>
+        <name_ua_full>Ялинка штучна лита Засніжена 1,8 м (375829)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Засніжена 1,8 м</name_ua>
+        <name>Елка искусственная литая Richman Заснеженная 1,8м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Засніжена» заввишки 1,8 м виглядає так, ніби її щойно принесли із зимового лісу. Гілки густо вкриті білим «снігом», з-під якого подекуди проглядає зелена хвоя. Ялинка святкова вже без декору, а з теплою гірляндою створює атмосферу зимової казки. Особливо гарно пасує до світлих і скандинавських інтер'єрів. Висота 1,8 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Заснеженная» высотой 1,8 м выглядит так, будто ее только что принесли из зимнего леса. Ветви густо покрыты белым «снежом», из-под которого кое-где просматривается зеленая хвоя. Елка праздничная уже без декора, а с теплой гирляндой создает атмосферу зимней сказки. Особенно хорошо подходит светлым и скандинавским интерьерам. Высота 1,8 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Засніжена</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">180</param>
+        <param name="Діаметр нижнього ярусу, см:">130</param>
+        <param name="Колір хвої:">Білий (засніжений)</param>
+        <param name="Кількість ярусів:">19</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087171" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=112</url>
+        <price_opt>7188</price_opt>
+        <price>8628</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087171.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087171_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087171_3.jpg</picture>
+        <name_ua_full>Ялинка штучна лита Засніжена 2,1 м (960381)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Засніжена 2,1 м</name_ua>
+        <name>Елка искусственная литая Richman Заснеженная 2,1 м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Засніжена» заввишки 2,1 м виглядає так, ніби її щойно принесли із зимового лісу. Гілки густо вкриті білим «снігом», з-під якого подекуди проглядає зелена хвоя. Ялинка святкова вже без декору, а з теплою гірляндою створює атмосферу зимової казки. Особливо гарно пасує до світлих і скандинавських інтер'єрів. Висота 2,1 м підходить для більшості квартир і будинків зі стандартною стелею, і над верхівкою ще лишається місце для зірки. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Заснеженная» высотой 2,1 м выглядит так, будто ее только что принесли из зимнего леса. Ветви густо покрыты белым «снежом», из-под которого кое-где просматривается зеленая хвоя. Елка праздничная уже без декора, а с теплой гирляндой создает атмосферу зимней сказки. Особенно хорошо подходит светлым и скандинавским интерьерам. Высота 2,1 м подходит для большинства квартир и домов со стандартным потолком, и над верхушкой еще остается место для звезды. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Засніжена</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">210</param>
+        <param name="Діаметр нижнього ярусу, см:">148</param>
+        <param name="Колір хвої:">Білий (засніжений)</param>
+        <param name="Кількість ярусів:">23</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087172" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=113</url>
+        <price_opt>8688</price_opt>
+        <price>10428</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087172.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087172_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087172_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087172_4.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087172_5.png</picture>
+        <name_ua_full>Ялинка штучна лита Засніжена 2,3 м (804156)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Засніжена 2,3 м</name_ua>
+        <name>Елка искусственная литая Richman Заснеженная 2,3м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Засніжена» заввишки 2,3 м виглядає так, ніби її щойно принесли із зимового лісу. Гілки густо вкриті білим «снігом», з-під якого подекуди проглядає зелена хвоя. Ялинка святкова вже без декору, а з теплою гірляндою створює атмосферу зимової казки. Особливо гарно пасує до світлих і скандинавських інтер'єрів. Висота 2,3 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Заснеженная» высотой 2,3 м выглядит так, будто ее только что принесли из зимнего леса. Ветви густо покрыты белым «снежом», из-под которого кое-где просматривается зеленая хвоя. Елка праздничная уже без декора, а с теплой гирляндой создает атмосферу зимней сказки. Особенно хорошо подходит светлым и скандинавским интерьерам. Высота 2,3 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Засніжена</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">230</param>
+        <param name="Діаметр нижнього ярусу, см:">148</param>
+        <param name="Колір хвої:">Білий (засніжений)</param>
+        <param name="Кількість ярусів:">23</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
+      <video></video>
+      </offer>
+        <offer id="R00000087173" available="true">
+        <stock_quantity>5</stock_quantity>
+        <origin>Україна</origin>
+        <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=114</url>
+        <price_opt>12828</price_opt>
+        <price>15396</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>15</categoryId>
+        <vendor>Richman</vendor>
+        <uktzed>9505</uktzed>
+        <warranty>12 місяців</warranty>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087173.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087173_2.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087173_3.png</picture>
+        <picture>https://richmangroup.com.ua/rd/xml/Photo_Zelene_Derevo/R00000087173_4.png</picture>
+        <name_ua_full>Ялинка штучна лита Засніжена 2,5 м (681407)</name_ua_full>
+        <name_ua>Ялинка штучна лита Richman Засніжена 2,5 м</name_ua>
+        <name>Елка искусственная литая Richman Заснеженная 2,5м</name>
+        <description_ua><![CDATA[Лита штучна ялинка RICHMAN «Засніжена» заввишки 2,5 м виглядає так, ніби її щойно принесли із зимового лісу. Гілки густо вкриті білим «снігом», з-під якого подекуди проглядає зелена хвоя. Ялинка святкова вже без декору, а з теплою гірляндою створює атмосферу зимової казки. Особливо гарно пасує до світлих і скандинавських інтер'єрів. Висота 2,5 м розрахована на вітальню з високою стелею, просторий хол, офіс, ресторан чи магазин. Хвоя відлита за формою живих голок, тому ялинка виглядає натурально навіть зблизька. Лита хвоя приємна на дотик, не осипається, не мнеться й зберігає форму багато сезонів. Ялинка без запаху, поливати її й прибирати голки не потрібно. Металева підставка в комплекті.]]></description_ua>
+        <description><![CDATA[Литая искусственная елка RICHMAN «Заснеженная» высотой 2,5 м выглядит так, будто ее только что принесли из зимнего леса. Ветви густо покрыты белым «снежом», из-под которого кое-где просматривается зеленая хвоя. Елка праздничная уже без декора, а с теплой гирляндой создает атмосферу зимней сказки. Особенно хорошо подходит светлым и скандинавским интерьерам. Высота 2,5 м рассчитана на гостиную с высоким потолком, просторный холл, офис, ресторан или магазин. Хвоя отлита по форме живых игл, поэтому елка выглядит натурально даже вблизи. Литая хвоя приятна на ощупь, не осыпается, не мнется и сохраняет форму много сезонов. Елка без запаха, поливать ее и убирать иглы не нужно. Металлическая подставка в комплекте.]]></description>
+        <param name="Тип:">Штучна ялинка</param>
+        <param name="Модель:">Засніжена</param>
+        <param name="Матеріал хвої:">Лита хвоя</param>
+        <param name="Висота, см:">250</param>
+        <param name="Діаметр нижнього ярусу, см:">158</param>
+        <param name="Колір хвої:">Білий (засніжений)</param>
+        <param name="Кількість ярусів:">25</param>
+        <param name="Підставка:">Металева, в комплекті</param>
+        <param name="Запах:">Відсутній</param>
+        <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
     </offers>
