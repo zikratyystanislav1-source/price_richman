@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 11:41">
+<yml_catalog date="2026-12-09 19:27">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -318,7 +318,7 @@
       <video></video>
       </offer>
         <offer id="R00000053311" available="true">
-        <stock_quantity>27</stock_quantity>
+        <stock_quantity>28</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-vektor-pro-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>5724</price_opt>
@@ -1200,7 +1200,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>139</stock_quantity>
+        <stock_quantity>126</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4614</price_opt>
@@ -1883,7 +1883,7 @@
       <video></video>
       </offer>
         <offer id="IM0000033" available="true">
-        <stock_quantity>626</stock_quantity>
+        <stock_quantity>566</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-ultra-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chornijj/</url>
         <price_opt>2730</price_opt>
@@ -2087,7 +2087,7 @@
       <video></video>
       </offer>
         <offer id="IM0000031" available="true">
-        <stock_quantity>90</stock_quantity>
+        <stock_quantity>88</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-bali-komplektaciya-khrom-mekhanizm-dt-deep-tilt-obbivka-chornijj/</url>
         <price_opt>5562</price_opt>
@@ -5382,7 +5382,7 @@
       <video></video>
       </offer>
         <offer id="R00000042293" available="true">
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/pidstavka-pid-kviti-kvitkar-velika/</url>
         <price_opt>744</price_opt>
@@ -38087,8 +38087,8 @@
         <param name="Об'єм пакування:">1,30 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000000288" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000000288" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-vizit-komplektaciya-podvijjnijj-obbivka-flajj-2230/</url>
         <price_opt>14022</price_opt>
@@ -46115,8 +46115,8 @@
         <param name="Об'єм пакування:">0,67 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000047721" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000047721" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-ofis-komplektaciya-podvijjnijj-zi-spinkoyu-i-pidlokitnikami-na-metalokarkasi-obbivka-rokki-95/</url>
         <price_opt>12624</price_opt>
@@ -58462,8 +58462,8 @@
         <param name="Об'єм упаковки:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049864" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000049864" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-alberto-komplektaciya-khrom-p1-mekhanizm-m-1-tilt-obbivka-flai%cc%86-2230/</url>
         <price_opt>9666</price_opt>
@@ -71777,7 +71777,7 @@
       <video></video>
       </offer>
         <offer id="R00000051449" available="true">
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-rokki-95/</url>
         <price_opt>7728</price_opt>
@@ -78873,8 +78873,8 @@
         <param name="Об'єм пакування:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000042548" available="true">
-        <stock_quantity>10</stock_quantity>
+        <offer id="R00000042548" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-plastik-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>4974</price_opt>
@@ -90728,8 +90728,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-ajjvori/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90763,8 +90763,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90798,8 +90798,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-ajjvori/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90833,8 +90833,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90868,8 +90868,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-ajjvori/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90903,8 +90903,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90938,8 +90938,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-ajjvori/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -90973,8 +90973,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91008,8 +91008,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-grafitovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91043,8 +91043,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91078,8 +91078,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-grafitovijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91112,8 +91112,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91146,8 +91146,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-grafitovijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91181,8 +91181,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91216,8 +91216,8 @@
         <stock_quantity>30</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-grafitovijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91251,8 +91251,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91286,8 +91286,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-grafitovijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91321,8 +91321,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91356,8 +91356,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-bilijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91391,8 +91391,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91426,8 +91426,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-bilijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91459,8 +91459,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91492,8 +91492,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-bilijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91527,8 +91527,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91562,8 +91562,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-bilijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91597,8 +91597,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91632,8 +91632,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-bilijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91667,8 +91667,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91702,8 +91702,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-blakitnijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91737,8 +91737,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91772,8 +91772,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-blakitnijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91805,8 +91805,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91838,8 +91838,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-blakitnijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91873,8 +91873,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91908,8 +91908,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-blakitnijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91943,8 +91943,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -91978,8 +91978,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-blakitnijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92013,8 +92013,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92048,8 +92048,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-lavandovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92081,8 +92081,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-lavandovijj/</url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92116,8 +92116,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92151,8 +92151,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92184,8 +92184,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-lavandovijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92219,8 +92219,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92254,8 +92254,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-lavandovijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92289,8 +92289,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92324,8 +92324,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-lavandovijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92359,8 +92359,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92394,8 +92394,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-myatnijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92429,8 +92429,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92464,8 +92464,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-myatnijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92497,8 +92497,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92530,8 +92530,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-myatnijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92565,8 +92565,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92600,8 +92600,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-myatnijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92635,8 +92635,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92670,8 +92670,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-myatnijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92705,8 +92705,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92740,8 +92740,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-svitlo-sirijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92775,8 +92775,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92810,8 +92810,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-svitlo-sirijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92843,8 +92843,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92876,8 +92876,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-svitlo-sirijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92911,8 +92911,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92946,8 +92946,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-svitlo-sirijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -92981,8 +92981,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93016,8 +93016,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-svitlo-sirijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93051,8 +93051,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93086,8 +93086,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-chornijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93118,8 +93118,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93150,8 +93150,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-chornijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93182,8 +93182,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93214,8 +93214,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-chornijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93246,8 +93246,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93278,8 +93278,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-chornijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93310,8 +93310,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93342,8 +93342,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-chornijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93374,8 +93374,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93406,8 +93406,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-chornijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93438,8 +93438,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93470,8 +93470,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-chornijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93502,8 +93502,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93534,8 +93534,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-chornijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93566,8 +93566,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93598,8 +93598,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-buzkovijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93630,8 +93630,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93662,8 +93662,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93694,8 +93694,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93726,8 +93726,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93758,8 +93758,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93790,8 +93790,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93822,8 +93822,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93854,8 +93854,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93886,8 +93886,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93918,8 +93918,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93950,8 +93950,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -93982,8 +93982,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94014,8 +94014,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94046,8 +94046,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-buzkovijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94078,8 +94078,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94110,8 +94110,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-olivkovijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94143,8 +94143,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94176,8 +94176,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94208,8 +94208,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94240,8 +94240,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94273,8 +94273,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94306,8 +94306,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94338,8 +94338,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94370,8 +94370,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94403,8 +94403,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94436,8 +94436,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94468,8 +94468,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94500,8 +94500,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94533,8 +94533,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94566,8 +94566,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-olivkovijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94598,8 +94598,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94630,8 +94630,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-slivovijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94662,8 +94662,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94694,8 +94694,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-slivovijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94726,8 +94726,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94758,8 +94758,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-slivovijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94790,8 +94790,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94822,8 +94822,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-slivovijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94854,8 +94854,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94886,8 +94886,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-slivovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94918,8 +94918,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94950,8 +94950,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-slivovijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -94982,8 +94982,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95014,8 +95014,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-slivovijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95046,8 +95046,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95078,8 +95078,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-slivovijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95110,8 +95110,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95142,8 +95142,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-girchichnijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95174,8 +95174,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95206,8 +95206,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95238,8 +95238,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95270,8 +95270,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95302,8 +95302,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95334,8 +95334,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95366,8 +95366,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95398,8 +95398,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95430,8 +95430,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95462,8 +95462,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95494,8 +95494,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95526,8 +95526,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95558,8 +95558,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95590,8 +95590,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-girchichnijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95622,8 +95622,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95654,8 +95654,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-sirijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95686,8 +95686,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95718,8 +95718,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-sirijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95750,8 +95750,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95782,8 +95782,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-sirijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95814,8 +95814,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95846,8 +95846,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-sirijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95878,8 +95878,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95910,8 +95910,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-sirijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95942,8 +95942,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -95974,8 +95974,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-sirijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96006,8 +96006,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96038,8 +96038,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-sirijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96070,8 +96070,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96102,8 +96102,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-sirijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96134,8 +96134,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96166,8 +96166,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2352</price_opt>
-        <price>2826</price>
+        <price_opt>2454</price_opt>
+        <price>2946</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96198,8 +96198,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2442</price_opt>
-        <price>2934</price>
+        <price_opt>2544</price_opt>
+        <price>3054</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96230,8 +96230,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2580</price_opt>
-        <price>3096</price>
+        <price_opt>2688</price_opt>
+        <price>3228</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96262,8 +96262,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2670</price_opt>
-        <price>3204</price>
+        <price_opt>2784</price_opt>
+        <price>3342</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96294,8 +96294,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96326,8 +96326,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2610</price_opt>
-        <price>3132</price>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96358,8 +96358,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2748</price_opt>
-        <price>3300</price>
+        <price_opt>2868</price_opt>
+        <price>3444</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96390,8 +96390,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2838</price_opt>
-        <price>3408</price>
+        <price_opt>2958</price_opt>
+        <price>3552</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96422,8 +96422,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2574</price_opt>
-        <price>3090</price>
+        <price_opt>2682</price_opt>
+        <price>3222</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96454,8 +96454,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2664</price_opt>
-        <price>3198</price>
+        <price_opt>2778</price_opt>
+        <price>3336</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96486,8 +96486,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2922</price_opt>
+        <price>3510</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96518,8 +96518,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2892</price_opt>
-        <price>3474</price>
+        <price_opt>3018</price_opt>
+        <price>3624</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96550,8 +96550,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>3246</price_opt>
-        <price>3900</price>
+        <price_opt>3384</price_opt>
+        <price>4062</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96582,8 +96582,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3336</price_opt>
-        <price>4008</price>
+        <price_opt>3474</price_opt>
+        <price>4170</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96614,8 +96614,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>3480</price_opt>
-        <price>4176</price>
+        <price_opt>3624</price_opt>
+        <price>4350</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96646,8 +96646,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3564</price_opt>
-        <price>4278</price>
+        <price_opt>3714</price_opt>
+        <price>4458</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96678,8 +96678,8 @@
         <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-maksi-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>2910</price_opt>
-        <price>3492</price>
+        <price_opt>3036</price_opt>
+        <price>3648</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96710,8 +96710,8 @@
         <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3000</price_opt>
-        <price>3600</price>
+        <price_opt>3126</price_opt>
+        <price>3756</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96742,8 +96742,8 @@
         <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-maksi-strajjp-satin-kolir-svitlo-blakitnijj/</url>
-        <price_opt>3144</price_opt>
-        <price>3774</price>
+        <price_opt>3270</price_opt>
+        <price>3924</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96774,8 +96774,8 @@
         <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3228</price_opt>
-        <price>3876</price>
+        <price_opt>3366</price_opt>
+        <price>4044</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96806,8 +96806,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2352</price_opt>
-        <price>2826</price>
+        <price_opt>2454</price_opt>
+        <price>2946</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96838,8 +96838,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2442</price_opt>
-        <price>2934</price>
+        <price_opt>2544</price_opt>
+        <price>3054</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96870,8 +96870,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2580</price_opt>
-        <price>3096</price>
+        <price_opt>2688</price_opt>
+        <price>3228</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96902,8 +96902,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2670</price_opt>
-        <price>3204</price>
+        <price_opt>2784</price_opt>
+        <price>3342</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96934,8 +96934,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96966,8 +96966,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2610</price_opt>
-        <price>3132</price>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -96998,8 +96998,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2748</price_opt>
-        <price>3300</price>
+        <price_opt>2868</price_opt>
+        <price>3444</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97030,8 +97030,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2838</price_opt>
-        <price>3408</price>
+        <price_opt>2958</price_opt>
+        <price>3552</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97062,8 +97062,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2574</price_opt>
-        <price>3090</price>
+        <price_opt>2682</price_opt>
+        <price>3222</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97094,8 +97094,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2664</price_opt>
-        <price>3198</price>
+        <price_opt>2778</price_opt>
+        <price>3336</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97126,8 +97126,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2922</price_opt>
+        <price>3510</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97158,8 +97158,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2892</price_opt>
-        <price>3474</price>
+        <price_opt>3018</price_opt>
+        <price>3624</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97190,8 +97190,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>3246</price_opt>
-        <price>3900</price>
+        <price_opt>3384</price_opt>
+        <price>4062</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97222,8 +97222,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3336</price_opt>
-        <price>4008</price>
+        <price_opt>3474</price_opt>
+        <price>4170</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97254,8 +97254,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>3480</price_opt>
-        <price>4176</price>
+        <price_opt>3624</price_opt>
+        <price>4350</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97286,8 +97286,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3564</price_opt>
-        <price>4278</price>
+        <price_opt>3714</price_opt>
+        <price>4458</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97318,8 +97318,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-maksi-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>2910</price_opt>
-        <price>3492</price>
+        <price_opt>3036</price_opt>
+        <price>3648</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97350,8 +97350,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3000</price_opt>
-        <price>3600</price>
+        <price_opt>3126</price_opt>
+        <price>3756</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97382,8 +97382,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-maksi-strajjp-satin-kolir-temno-sinijj/</url>
-        <price_opt>3144</price_opt>
-        <price>3774</price>
+        <price_opt>3270</price_opt>
+        <price>3924</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97414,8 +97414,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3228</price_opt>
-        <price>3876</price>
+        <price_opt>3366</price_opt>
+        <price>4044</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97446,8 +97446,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2352</price_opt>
-        <price>2826</price>
+        <price_opt>2454</price_opt>
+        <price>2946</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97478,8 +97478,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2442</price_opt>
-        <price>2934</price>
+        <price_opt>2544</price_opt>
+        <price>3054</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97510,8 +97510,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2580</price_opt>
-        <price>3096</price>
+        <price_opt>2688</price_opt>
+        <price>3228</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97542,8 +97542,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2670</price_opt>
-        <price>3204</price>
+        <price_opt>2784</price_opt>
+        <price>3342</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97574,8 +97574,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97606,8 +97606,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2610</price_opt>
-        <price>3132</price>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97638,8 +97638,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2748</price_opt>
-        <price>3300</price>
+        <price_opt>2868</price_opt>
+        <price>3444</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97670,8 +97670,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2838</price_opt>
-        <price>3408</price>
+        <price_opt>2958</price_opt>
+        <price>3552</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97702,8 +97702,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2574</price_opt>
-        <price>3090</price>
+        <price_opt>2682</price_opt>
+        <price>3222</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97734,8 +97734,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2664</price_opt>
-        <price>3198</price>
+        <price_opt>2778</price_opt>
+        <price>3336</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97766,8 +97766,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2922</price_opt>
+        <price>3510</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97798,8 +97798,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2892</price_opt>
-        <price>3474</price>
+        <price_opt>3018</price_opt>
+        <price>3624</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97830,8 +97830,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>3246</price_opt>
-        <price>3900</price>
+        <price_opt>3384</price_opt>
+        <price>4062</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97862,8 +97862,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3336</price_opt>
-        <price>4008</price>
+        <price_opt>3474</price_opt>
+        <price>4170</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97894,8 +97894,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>3480</price_opt>
-        <price>4176</price>
+        <price_opt>3624</price_opt>
+        <price>4350</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97926,8 +97926,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3564</price_opt>
-        <price>4278</price>
+        <price_opt>3714</price_opt>
+        <price>4458</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97958,8 +97958,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-maksi-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>2910</price_opt>
-        <price>3492</price>
+        <price_opt>3036</price_opt>
+        <price>3648</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -97990,8 +97990,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3000</price_opt>
-        <price>3600</price>
+        <price_opt>3126</price_opt>
+        <price>3756</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98022,8 +98022,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-maksi-strajjp-satin-kolir-korichnevijj/</url>
-        <price_opt>3144</price_opt>
-        <price>3774</price>
+        <price_opt>3270</price_opt>
+        <price>3924</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98054,8 +98054,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3228</price_opt>
-        <price>3876</price>
+        <price_opt>3366</price_opt>
+        <price>4044</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98086,8 +98086,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2352</price_opt>
-        <price>2826</price>
+        <price_opt>2454</price_opt>
+        <price>2946</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98118,8 +98118,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2442</price_opt>
-        <price>2934</price>
+        <price_opt>2544</price_opt>
+        <price>3054</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98150,8 +98150,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2580</price_opt>
-        <price>3096</price>
+        <price_opt>2688</price_opt>
+        <price>3228</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98182,8 +98182,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2670</price_opt>
-        <price>3204</price>
+        <price_opt>2784</price_opt>
+        <price>3342</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98214,8 +98214,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98246,8 +98246,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2610</price_opt>
-        <price>3132</price>
+        <price_opt>2718</price_opt>
+        <price>3264</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98278,8 +98278,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2748</price_opt>
-        <price>3300</price>
+        <price_opt>2868</price_opt>
+        <price>3444</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98310,8 +98310,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2838</price_opt>
-        <price>3408</price>
+        <price_opt>2958</price_opt>
+        <price>3552</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98342,8 +98342,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2574</price_opt>
-        <price>3090</price>
+        <price_opt>2682</price_opt>
+        <price>3222</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98374,8 +98374,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2664</price_opt>
-        <price>3198</price>
+        <price_opt>2778</price_opt>
+        <price>3336</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98406,8 +98406,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2922</price_opt>
+        <price>3510</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98438,8 +98438,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2892</price_opt>
-        <price>3474</price>
+        <price_opt>3018</price_opt>
+        <price>3624</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98470,8 +98470,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>3246</price_opt>
-        <price>3900</price>
+        <price_opt>3384</price_opt>
+        <price>4062</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98502,8 +98502,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3336</price_opt>
-        <price>4008</price>
+        <price_opt>3474</price_opt>
+        <price>4170</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98534,8 +98534,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>3480</price_opt>
-        <price>4176</price>
+        <price_opt>3624</price_opt>
+        <price>4350</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98566,8 +98566,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3564</price_opt>
-        <price>4278</price>
+        <price_opt>3714</price_opt>
+        <price>4458</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98598,8 +98598,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-maksi-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>2910</price_opt>
-        <price>3492</price>
+        <price_opt>3036</price_opt>
+        <price>3648</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98630,8 +98630,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3000</price_opt>
-        <price>3600</price>
+        <price_opt>3126</price_opt>
+        <price>3756</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98662,8 +98662,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-maksi-strajjp-satin-kolir-chornijj/</url>
-        <price_opt>3144</price_opt>
-        <price>3774</price>
+        <price_opt>3270</price_opt>
+        <price>3924</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98694,8 +98694,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3228</price_opt>
-        <price>3876</price>
+        <price_opt>3366</price_opt>
+        <price>4044</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98726,8 +98726,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98758,8 +98758,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98790,8 +98790,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98822,8 +98822,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98854,8 +98854,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98886,8 +98886,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98918,8 +98918,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98950,8 +98950,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -98982,8 +98982,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99014,8 +99014,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99046,8 +99046,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99078,8 +99078,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99110,8 +99110,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99142,8 +99142,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99174,8 +99174,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-temno-bezhevijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99206,8 +99206,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99238,8 +99238,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-korichnevijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99270,8 +99270,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99302,8 +99302,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99334,8 +99334,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99366,8 +99366,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99398,8 +99398,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99430,8 +99430,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99462,8 +99462,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99494,8 +99494,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99526,8 +99526,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99558,8 +99558,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99590,8 +99590,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99622,8 +99622,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99654,8 +99654,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99686,8 +99686,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-korichnevijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99718,8 +99718,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99750,8 +99750,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-lavandovijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99782,8 +99782,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99814,8 +99814,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99846,8 +99846,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99878,8 +99878,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99910,8 +99910,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99942,8 +99942,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -99974,8 +99974,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100006,8 +100006,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100038,8 +100038,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100070,8 +100070,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100102,8 +100102,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100134,8 +100134,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100166,8 +100166,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100198,8 +100198,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-lavandovijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100230,8 +100230,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100262,8 +100262,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-ranfors-kolir-bezhevijj/</url>
-        <price_opt>1848</price_opt>
-        <price>2220</price>
+        <price_opt>1926</price_opt>
+        <price>2316</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100294,8 +100294,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>1914</price_opt>
-        <price>2298</price>
+        <price_opt>1992</price_opt>
+        <price>2394</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100326,8 +100326,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2076</price_opt>
-        <price>2496</price>
+        <price_opt>2166</price_opt>
+        <price>2604</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100358,8 +100358,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2142</price_opt>
-        <price>2574</price>
+        <price_opt>2232</price_opt>
+        <price>2682</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100390,8 +100390,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2112</price_opt>
-        <price>2538</price>
+        <price_opt>2202</price_opt>
+        <price>2646</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100422,8 +100422,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2172</price_opt>
-        <price>2610</price>
+        <price_opt>2268</price_opt>
+        <price>2724</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100454,8 +100454,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-dvospalna-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2340</price_opt>
-        <price>2808</price>
+        <price_opt>2436</price_opt>
+        <price>2928</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100486,8 +100486,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2406</price_opt>
-        <price>2892</price>
+        <price_opt>2502</price_opt>
+        <price>3006</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100518,8 +100518,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100550,8 +100550,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2358</price_opt>
-        <price>2832</price>
+        <price_opt>2460</price_opt>
+        <price>2952</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100582,8 +100582,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-ehvro-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100614,8 +100614,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2592</price_opt>
-        <price>3114</price>
+        <price_opt>2700</price_opt>
+        <price>3240</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100646,8 +100646,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2742</price_opt>
-        <price>3294</price>
+        <price_opt>2862</price_opt>
+        <price>3438</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100678,8 +100678,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2808</price_opt>
-        <price>3372</price>
+        <price_opt>2928</price_opt>
+        <price>3516</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100710,8 +100710,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-simejjnijj-ranfors-kolir-bezhevijj/</url>
-        <price_opt>2976</price_opt>
-        <price>3576</price>
+        <price_opt>3096</price_opt>
+        <price>3720</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100742,8 +100742,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3036</price_opt>
-        <price>3648</price>
+        <price_opt>3162</price_opt>
+        <price>3798</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100774,8 +100774,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-polutorna-varena-bavovna-kolir-temno-sinijj/</url>
-        <price_opt>2298</price_opt>
-        <price>2760</price>
+        <price_opt>2394</price_opt>
+        <price>2874</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100807,8 +100807,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2376</price_opt>
-        <price>2856</price>
+        <price_opt>2472</price_opt>
+        <price>2970</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100840,8 +100840,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-na-rezinci-polutorna-varena-bavovna-kolir-temno-sinijj/</url>
-        <price_opt>2526</price_opt>
-        <price>3036</price>
+        <price_opt>2634</price_opt>
+        <price>3162</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100873,8 +100873,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2604</price_opt>
-        <price>3126</price>
+        <price_opt>2712</price_opt>
+        <price>3258</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100906,8 +100906,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-dvospalna-varena-bavovna-kolir-temno-sinijj/</url>
-        <price_opt>2466</price_opt>
-        <price>2964</price>
+        <price_opt>2568</price_opt>
+        <price>3084</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100939,8 +100939,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2544</price_opt>
-        <price>3054</price>
+        <price_opt>2646</price_opt>
+        <price>3180</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -100972,8 +100972,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-ehvro-varena-bavovna-kolir-temno-sinijj/</url>
-        <price_opt>2520</price_opt>
-        <price>3024</price>
+        <price_opt>2628</price_opt>
+        <price>3156</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -101005,8 +101005,8 @@
         <stock_quantity>20</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>2598</price_opt>
-        <price>3120</price>
+        <price_opt>2706</price_opt>
+        <price>3252</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -101038,8 +101038,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/komplekt-postilnoi-bilizni-simejjnijj-varena-bavovna-kolir-temno-sinijj/</url>
-        <price_opt>3024</price_opt>
-        <price>3630</price>
+        <price_opt>3150</price_opt>
+        <price>3780</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -101071,8 +101071,8 @@
         <stock_quantity>10</stock_quantity>
         <origin>Україна</origin>
         <url></url>
-        <price_opt>3102</price_opt>
-        <price>3726</price>
+        <price_opt>3228</price_opt>
+        <price>3876</price>
         <currencyId>UAH</currencyId>
         <categoryId>12</categoryId>
         <vendor>Richman</vendor>
@@ -107179,7 +107179,7 @@
       <video></video>
       </offer>
         <offer id="R00000076343" available="true">
-        <stock_quantity>39</stock_quantity>
+        <stock_quantity>37</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-game-black-rgb-led-1200-kh-600-bst-01led/</url>
         <price_opt>7968</price_opt>
@@ -107257,7 +107257,7 @@
       <video></video>
       </offer>
         <offer id="R00000076348" available="true">
-        <stock_quantity>38</stock_quantity>
+        <stock_quantity>36</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-white-bsth-02/</url>
         <price_opt>5868</price_opt>
@@ -107295,7 +107295,7 @@
       <video></video>
       </offer>
         <offer id="R00000076346" available="true">
-        <stock_quantity>91</stock_quantity>
+        <stock_quantity>90</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-1400-kh-600-bstl-01/</url>
         <price_opt>8904</price_opt>
@@ -108510,7 +108510,7 @@
         <price_opt>618</price_opt>
         <price>744</price>
         <currencyId>UAH</currencyId>
-        <categoryId>15</categoryId>
+        <categoryId>16</categoryId>
         <vendor>Richman</vendor>
         <uktzed>9505</uktzed>
         <warranty>12 місяців</warranty>
@@ -108542,7 +108542,7 @@
         <price_opt>534</price_opt>
         <price>642</price>
         <currencyId>UAH</currencyId>
-        <categoryId>15</categoryId>
+        <categoryId>16</categoryId>
         <vendor>Richman</vendor>
         <uktzed>9505</uktzed>
         <warranty>12 місяців</warranty>
@@ -108571,7 +108571,7 @@
         <price_opt>768</price_opt>
         <price>924</price>
         <currencyId>UAH</currencyId>
-        <categoryId>15</categoryId>
+        <categoryId>16</categoryId>
         <vendor>Richman</vendor>
         <uktzed>9505</uktzed>
         <warranty>12 місяців</warranty>
@@ -108602,7 +108602,7 @@
         <price_opt>768</price_opt>
         <price>924</price>
         <currencyId>UAH</currencyId>
-        <categoryId>15</categoryId>
+        <categoryId>16</categoryId>
         <vendor>Richman</vendor>
         <uktzed>9505</uktzed>
         <warranty>12 місяців</warranty>
@@ -108634,7 +108634,7 @@
         <price_opt>768</price_opt>
         <price>924</price>
         <currencyId>UAH</currencyId>
-        <categoryId>15</categoryId>
+        <categoryId>16</categoryId>
         <vendor>Richman</vendor>
         <uktzed>9505</uktzed>
         <warranty>12 місяців</warranty>
