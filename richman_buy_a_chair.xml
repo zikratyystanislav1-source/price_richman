@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 17:04">
+<yml_catalog date="2026-12-11 10:52">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -378,7 +378,7 @@
       <video></video>
       </offer>
         <offer id="R00000046588" available="true">
-        <stock_quantity>135</stock_quantity>
+        <stock_quantity>128</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-dekart-komplektaciya-khrom-mekhanizm-synshro-obbivka-sitka-chorna/</url>
         <price_opt>6558</price_opt>
@@ -1670,7 +1670,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003214" available="true">
-        <stock_quantity>107</stock_quantity>
+        <stock_quantity>85</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-solana-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4362</price_opt>
@@ -3187,7 +3187,7 @@
       <video></video>
       </offer>
         <offer id="IM0000040" available="true">
-        <stock_quantity>35</stock_quantity>
+        <stock_quantity>29</stock_quantity>
         <origin>Import</origin>
         <url></url>
         <price_opt>6210</price_opt>
@@ -4168,7 +4168,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003113" available="true">
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-mia-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-blakitnijj/</url>
         <price_opt>3180</price_opt>
@@ -4212,7 +4212,7 @@
       <video></video>
       </offer>
         <offer id="R00000040009" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-mia-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-rozhevijj/</url>
         <price_opt>3180</price_opt>
@@ -68523,7 +68523,7 @@
       <video></video>
       </offer>
         <offer id="R00000049418" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-medzhik-dk-grejj/</url>
         <price_opt>7992</price_opt>
@@ -71453,7 +71453,7 @@
       <video></video>
       </offer>
         <offer id="R00000053501" available="true">
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-salviya-97/</url>
         <price_opt>8166</price_opt>
@@ -106987,7 +106987,7 @@
       <video></video>
       </offer>
         <offer id="R00000076352" available="true">
-        <stock_quantity>99</stock_quantity>
+        <stock_quantity>81</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5490</price_opt>
@@ -107257,7 +107257,7 @@
       <video></video>
       </offer>
         <offer id="R00000076348" available="true">
-        <stock_quantity>36</stock_quantity>
+        <stock_quantity>35</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-white-bsth-02/</url>
         <price_opt>5868</price_opt>
@@ -108658,8 +108658,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087150" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000087150" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=128</url>
         <price_opt>2418</price_opt>
@@ -108811,8 +108811,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087155" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087155" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=107</url>
         <price_opt>2940</price_opt>
@@ -108969,7 +108969,7 @@
       <video></video>
       </offer>
         <offer id="R00000087160" available="true">
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=119</url>
         <price_opt>2940</price_opt>
@@ -109255,8 +109255,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087169" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000087169" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=111</url>
         <price_opt>3942</price_opt>
@@ -109491,8 +109491,8 @@
         <param name="Вага, кг:">2,2</param>
       <video></video>
       </offer>
-        <offer id="R00000086716" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086716" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-wok-chavunna-35-l-260kh120-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu/</url>
         <price_opt>1020</price_opt>
@@ -109912,8 +109912,8 @@
         <param name="Вага, кг:">3,5</param>
       <video></video>
       </offer>
-        <offer id="R00000086727" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086727" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-zi-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>828</price_opt>
@@ -110613,8 +110613,8 @@
         <param name="Вага, кг:">2,8</param>
       <video></video>
       </offer>
-        <offer id="R00000086745" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086745" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-280kh40-mm-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>954</price_opt>
@@ -112797,8 +112797,8 @@
         <param name="Вага, кг:">5,2</param>
       <video></video>
       </offer>
-        <offer id="R00000086804" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086804" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastriulia-wok-chavunna-35-l-260kh120-mm-z-chavunnoiu-kryshkoiu-skovorodoiu-ta-derevianoiu-ruchkoiu-tm-syton/</url>
         <price_opt>1392</price_opt>
@@ -112834,8 +112834,8 @@
         <param name="Вага, кг:">4,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086805" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086805" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-4-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>1386</price_opt>
@@ -112952,8 +112952,8 @@
         <param name="Вага, кг:">4,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086808" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086808" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastriulia-wok-chavunna-35-l-260kh120-mm-z-chavunnoiu-kryshkoiu-ta-derevianoiu-ruchkoiu-tm-syton/</url>
         <price_opt>1326</price_opt>
@@ -113679,8 +113679,8 @@
         <param name="Вага, кг:">3,9</param>
       <video></video>
       </offer>
-        <offer id="R00000086828" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086828" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>1050</price_opt>
@@ -113760,8 +113760,8 @@
         <param name="Вага, кг:">3,3</param>
       <video></video>
       </offer>
-        <offer id="R00000086830" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086830" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/zharivnia-chavunna-soteinyk-240kh60-mm-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>984</price_opt>
@@ -113835,8 +113835,8 @@
         <param name="Вага, кг:">3,5</param>
       <video></video>
       </offer>
-        <offer id="R00000086832" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086832" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-z-chavunnoiu-kryshkoiu-tm-syton/</url>
         <price_opt>984</price_opt>
@@ -114219,8 +114219,8 @@
         <param name="Вага, кг:">3</param>
       <video></video>
       </offer>
-        <offer id="R00000086843" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086843" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastriulia-wok-chavunna-35-l-260kh120-mm-z-derevianoiu-ruchkoiu-tm-syton/</url>
         <price_opt>870</price_opt>
@@ -114446,8 +114446,8 @@
         <param name="Вага, кг:">2,5</param>
       <video></video>
       </offer>
-        <offer id="R00000086849" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086849" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-280kh40-mm-z-derevianoiu-ruchkoiu-tm-syton/</url>
         <price_opt>786</price_opt>
@@ -114838,8 +114838,8 @@
         <param name="Вага, кг:">2,1</param>
       <video></video>
       </offer>
-        <offer id="R00000086859" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086859" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-200kh100-mm-tm-syton/</url>
         <price_opt>708</price_opt>
@@ -116357,8 +116357,8 @@
         <param name="Вага, кг:">3,4</param>
       <video></video>
       </offer>
-        <offer id="R00000086901" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086901" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/pidstavka-pid-kazan-metaleva-diametr-40-sm-tm-syton/</url>
         <price_opt>474</price_opt>
@@ -116455,8 +116455,8 @@
         <param name="Вага, кг:">1,3</param>
       <video></video>
       </offer>
-        <offer id="R00000086904" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086904" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/pidstavka-pid-kazan-metaleva-diametr-34-sm-tm-syton/</url>
         <price_opt>450</price_opt>
@@ -116709,8 +116709,8 @@
         <param name="Вага, кг:">1,3</param>
       <video></video>
       </offer>
-        <offer id="R00000086911" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086911" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kryshka-skovoroda-chavunna-240-mm-tm-syton/</url>
         <price_opt>420</price_opt>
@@ -118002,8 +118002,8 @@
         <param name="Вага, кг:">4,8</param>
       <video></video>
       </offer>
-        <offer id="R00000086951" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086951" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-280kh40-mm-z-derevianoiu-ruchkoiu-ta-presom-tm-syton/</url>
         <price_opt>1530</price_opt>
