@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 10:52">
+<yml_catalog date="2026-12-15 20:10">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -91,7 +91,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002354" available="true">
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-blast-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>3126</price_opt>
@@ -258,8 +258,8 @@
         <param name="Об'єм упаковки:">0,14 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049770" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049770" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-vektor-pro-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-sitka-sira/</url>
         <price_opt>5724</price_opt>
@@ -378,7 +378,7 @@
       <video></video>
       </offer>
         <offer id="R00000046588" available="true">
-        <stock_quantity>128</stock_quantity>
+        <stock_quantity>127</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-dekart-komplektaciya-khrom-mekhanizm-synshro-obbivka-sitka-chorna/</url>
         <price_opt>6558</price_opt>
@@ -1034,7 +1034,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003216" available="true">
-        <stock_quantity>78</stock_quantity>
+        <stock_quantity>77</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-koncept-komplektaciya-plastik-mekhanizm-synchro-obbivka-sitka-chorna/</url>
         <price_opt>7470</price_opt>
@@ -1200,7 +1200,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>126</stock_quantity>
+        <stock_quantity>125</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4614</price_opt>
@@ -1502,7 +1502,7 @@
       <video></video>
       </offer>
         <offer id="R00000048369" available="true">
-        <stock_quantity>149</stock_quantity>
+        <stock_quantity>148</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-skajjlajjn-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sira/</url>
         <price_opt>5598</price_opt>
@@ -1769,7 +1769,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003212" available="true">
-        <stock_quantity>57</stock_quantity>
+        <stock_quantity>56</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-token-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>5352</price_opt>
@@ -1883,7 +1883,7 @@
       <video></video>
       </offer>
         <offer id="IM0000033" available="true">
-        <stock_quantity>566</stock_quantity>
+        <stock_quantity>559</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-ultra-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chornijj/</url>
         <price_opt>2730</price_opt>
@@ -2087,7 +2087,7 @@
       <video></video>
       </offer>
         <offer id="IM0000031" available="true">
-        <stock_quantity>88</stock_quantity>
+        <stock_quantity>83</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-bali-komplektaciya-khrom-mekhanizm-dt-deep-tilt-obbivka-chornijj/</url>
         <price_opt>5562</price_opt>
@@ -2402,7 +2402,7 @@
       <video></video>
       </offer>
         <offer id="R00000040822" available="true">
-        <stock_quantity>32</stock_quantity>
+        <stock_quantity>31</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-bingo-komplektaciya-khrom-mekhanizm-piastra-obbivka-temno-sirijj/</url>
         <price_opt>3150</price_opt>
@@ -2810,7 +2810,7 @@
       <video></video>
       </offer>
         <offer id="IM0000021" available="true">
-        <stock_quantity>37</stock_quantity>
+        <stock_quantity>36</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-v-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-korichnevijj/</url>
         <price_opt>7644</price_opt>
@@ -4108,7 +4108,7 @@
       <video></video>
       </offer>
         <offer id="R00000041853" available="true">
-        <stock_quantity>139</stock_quantity>
+        <stock_quantity>133</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chorna/</url>
         <price_opt>8694</price_opt>
@@ -4434,7 +4434,7 @@
       <video></video>
       </offer>
         <offer id="IM0000019" available="true">
-        <stock_quantity>35</stock_quantity>
+        <stock_quantity>34</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-senator-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-korichneva/</url>
         <price_opt>7920</price_opt>
@@ -4734,7 +4734,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002639" available="true">
-        <stock_quantity>91</stock_quantity>
+        <stock_quantity>87</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/lavka-rozkladna-romeo/</url>
         <price_opt>2046</price_opt>
@@ -59296,7 +59296,7 @@
       <video></video>
       </offer>
         <offer id="R00000037143" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-atlant-komplektaciya-plastik-mekhanizm-m-1-tilt-obbivka-flai%cc%86-2230/</url>
         <price_opt>5094</price_opt>
@@ -60450,7 +60450,7 @@
       <video></video>
       </offer>
         <offer id="R00000049543" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-atlant-komplektaciya-khrom-p1-mekhanizm-m-2-anyfix-obbivka-misti-dk-grejj/</url>
         <price_opt>7098</price_opt>
@@ -60918,8 +60918,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049545" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049545" available="true">
+        <stock_quantity>4</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-atlant-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-misti-dk-grejj/</url>
         <price_opt>7098</price_opt>
@@ -61428,8 +61428,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049869" available="true">
-        <stock_quantity>2</stock_quantity>
+        <offer id="R00000049869" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-medzhik-shokolad/</url>
         <price_opt>6414</price_opt>
@@ -64335,7 +64335,7 @@
       <video></video>
       </offer>
         <offer id="R00000049885" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-komplektaciya-khrom-p4-mekhanizm-m-2-anyfix-obbivka-ameli-kofe/</url>
         <price_opt>11214</price_opt>
@@ -64789,8 +64789,8 @@
         <param name="Об'єм упаковки:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049726" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049726" available="true">
+        <stock_quantity>4</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-valensiya-komplektaciya-khrom-p4-mekhanizm-m-2-anyfix-obbivka-ameli-braun/</url>
         <price_opt>11214</price_opt>
@@ -68374,7 +68374,7 @@
       <video></video>
       </offer>
         <offer id="R00000049301" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-medzhik-bezh/</url>
         <price_opt>7992</price_opt>
@@ -68475,7 +68475,7 @@
       <video></video>
       </offer>
         <offer id="R00000049419" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-medzhik-dasti-violet/</url>
         <price_opt>7992</price_opt>
@@ -68672,8 +68672,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049584" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049584" available="true">
+        <stock_quantity>2</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-mustang-karamel/</url>
         <price_opt>8268</price_opt>
@@ -68725,7 +68725,7 @@
       <video></video>
       </offer>
         <offer id="R00000049579" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-kaliforniya-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-mustang-kofe/</url>
         <price_opt>8268</price_opt>
@@ -71243,7 +71243,7 @@
       <video></video>
       </offer>
         <offer id="R00000056472" available="true">
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-plastik-rich-mekhanizm-m-1-tilt-obbivka-flajj-2230/</url>
         <price_opt>7062</price_opt>
@@ -71777,7 +71777,7 @@
       <video></video>
       </offer>
         <offer id="R00000051449" available="true">
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-rokki-95/</url>
         <price_opt>7728</price_opt>
@@ -71940,7 +71940,7 @@
       <video></video>
       </offer>
         <offer id="R00000050129" available="true">
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-flajj-2230/</url>
         <price_opt>7728</price_opt>
@@ -72155,7 +72155,7 @@
       <video></video>
       </offer>
         <offer id="R00000054507" available="true">
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>7728</price_opt>
@@ -72211,7 +72211,7 @@
       <video></video>
       </offer>
         <offer id="R00000054506" available="true">
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-95/</url>
         <price_opt>7728</price_opt>
@@ -72372,7 +72372,7 @@
       <video></video>
       </offer>
         <offer id="R00000054509" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-florida-blek/</url>
         <price_opt>8064</price_opt>
@@ -77382,7 +77382,7 @@
       <video></video>
       </offer>
         <offer id="R00000037772" available="true">
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-foksi-komplektaciya-plastik-rich-mekhanizm-m-1-tilt-obbivka-medzhik-braun/</url>
         <price_opt>5904</price_opt>
@@ -78118,7 +78118,7 @@
       <video></video>
       </offer>
         <offer id="R00000050452" available="true">
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-frankfurt-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-rokki-16/</url>
         <price_opt>6510</price_opt>
@@ -78614,7 +78614,7 @@
       <video></video>
       </offer>
         <offer id="R00000036865" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-yuta-yu-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-flajj-2230/</url>
         <price_opt>5520</price_opt>
@@ -78768,7 +78768,7 @@
       <video></video>
       </offer>
         <offer id="R00000043069" available="true">
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-plastik-mekhanizm-m-2-anyfix-obbivka-sitka-sira/</url>
         <price_opt>5046</price_opt>
@@ -79046,8 +79046,8 @@
         <param name="Об'єм пакування:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000043064" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000043064" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-sitka-sira/</url>
         <price_opt>5280</price_opt>
@@ -101104,8 +101104,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>8262</price_opt>
-        <price>10321</price>
+        <price_opt>10032</price_opt>
+        <price>12534</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101143,8 +101143,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>6714</price_opt>
-        <price>8389</price>
+        <price_opt>8280</price_opt>
+        <price>10349</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101183,8 +101183,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8700</price_opt>
-        <price>10868</price>
+        <price_opt>10524</price_opt>
+        <price>13154</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101221,8 +101221,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7152</price_opt>
-        <price>8936</price>
+        <price_opt>8778</price_opt>
+        <price>10968</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101259,8 +101259,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8262</price_opt>
-        <price>10321</price>
+        <price_opt>10032</price_opt>
+        <price>12534</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101299,8 +101299,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6714</price_opt>
-        <price>8389</price>
+        <price_opt>8280</price_opt>
+        <price>10349</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101339,8 +101339,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8568</price_opt>
-        <price>10707</price>
+        <price_opt>10380</price_opt>
+        <price>12972</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101377,8 +101377,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>7020</price_opt>
-        <price>8775</price>
+        <price_opt>8634</price_opt>
+        <price>10786</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101415,8 +101415,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8184</price_opt>
-        <price>10224</price>
+        <price_opt>9942</price_opt>
+        <price>12425</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101458,8 +101458,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6636</price_opt>
-        <price>8292</price>
+        <price_opt>8196</price_opt>
+        <price>10240</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101499,8 +101499,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-bilijj-lamelna-osnova/</url>
-        <price_opt>8388</price_opt>
-        <price>10482</price>
+        <price_opt>10176</price_opt>
+        <price>12717</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101537,8 +101537,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-bilijj-metaleva-osnova/</url>
-        <price_opt>6840</price_opt>
-        <price>8550</price>
+        <price_opt>8430</price_opt>
+        <price>10531</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101575,8 +101575,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8826</price_opt>
-        <price>11029</price>
+        <price_opt>10674</price_opt>
+        <price>13336</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101613,8 +101613,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7278</price_opt>
-        <price>9097</price>
+        <price_opt>8922</price_opt>
+        <price>11151</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101651,8 +101651,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8388</price_opt>
-        <price>10482</price>
+        <price_opt>10176</price_opt>
+        <price>12717</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101689,8 +101689,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6840</price_opt>
-        <price>8550</price>
+        <price_opt>8430</price_opt>
+        <price>10531</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101727,8 +101727,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8700</price_opt>
-        <price>10868</price>
+        <price_opt>10524</price_opt>
+        <price>13154</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101765,8 +101765,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>7152</price_opt>
-        <price>8936</price>
+        <price_opt>8778</price_opt>
+        <price>10968</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101803,8 +101803,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8310</price_opt>
-        <price>10385</price>
+        <price_opt>10086</price_opt>
+        <price>12607</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101841,8 +101841,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-margarita-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6768</price_opt>
-        <price>8453</price>
+        <price_opt>8340</price_opt>
+        <price>10422</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101879,8 +101879,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-bilijj-lamelna-osnova/</url>
-        <price_opt>8994</price_opt>
-        <price>11238</price>
+        <price_opt>10860</price_opt>
+        <price>13572</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101917,8 +101917,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-bilijj-metaleva-osnova/</url>
-        <price_opt>7446</price_opt>
-        <price>9306</price>
+        <price_opt>9114</price_opt>
+        <price>11386</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101955,8 +101955,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>9432</price_opt>
-        <price>11785</price>
+        <price_opt>11358</price_opt>
+        <price>14191</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -101993,8 +101993,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7884</price_opt>
-        <price>9853</price>
+        <price_opt>9606</price_opt>
+        <price>12006</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102031,8 +102031,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8994</price_opt>
-        <price>11238</price>
+        <price_opt>10860</price_opt>
+        <price>13572</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102068,8 +102068,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>7446</price_opt>
-        <price>9306</price>
+        <price_opt>9114</price_opt>
+        <price>11386</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102106,8 +102106,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>9300</price_opt>
-        <price>11624</price>
+        <price_opt>11208</price_opt>
+        <price>14009</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102144,8 +102144,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>7758</price_opt>
-        <price>9692</price>
+        <price_opt>9462</price_opt>
+        <price>11823</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102182,8 +102182,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8916</price_opt>
-        <price>11141</price>
+        <price_opt>10770</price_opt>
+        <price>13462</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102220,8 +102220,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-skarlet-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>7368</price_opt>
-        <price>9209</price>
+        <price_opt>9024</price_opt>
+        <price>11277</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102258,8 +102258,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>10062</price_opt>
-        <price>12575</price>
+        <price_opt>12072</price_opt>
+        <price>15084</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102295,8 +102295,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>8520</price_opt>
-        <price>10643</price>
+        <price_opt>10320</price_opt>
+        <price>12899</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102333,8 +102333,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>10500</price_opt>
-        <price>13122</price>
+        <price_opt>12564</price_opt>
+        <price>15703</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102371,8 +102371,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>8952</price_opt>
-        <price>11190</price>
+        <price_opt>10818</price_opt>
+        <price>13518</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102409,8 +102409,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>10062</price_opt>
-        <price>12575</price>
+        <price_opt>12072</price_opt>
+        <price>15084</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102447,8 +102447,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>8520</price_opt>
-        <price>10643</price>
+        <price_opt>10320</price_opt>
+        <price>12899</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102485,8 +102485,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>10374</price_opt>
-        <price>12961</price>
+        <price_opt>12420</price_opt>
+        <price>15521</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102523,8 +102523,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>8826</price_opt>
-        <price>11029</price>
+        <price_opt>10674</price_opt>
+        <price>13336</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102561,8 +102561,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>9984</price_opt>
-        <price>12478</price>
+        <price_opt>11982</price_opt>
+        <price>14975</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102599,8 +102599,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-dzhokonda-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>8442</price_opt>
-        <price>10546</price>
+        <price_opt>10236</price_opt>
+        <price>12789</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102637,8 +102637,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>10476</price_opt>
-        <price>13090</price>
+        <price_opt>12534</price_opt>
+        <price>15667</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102675,8 +102675,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>10914</price_opt>
-        <price>13637</price>
+        <price_opt>13032</price_opt>
+        <price>16286</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102714,8 +102714,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>10476</price_opt>
-        <price>13090</price>
+        <price_opt>12534</price_opt>
+        <price>15667</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102752,8 +102752,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>10782</price_opt>
-        <price>13476</price>
+        <price_opt>12888</price_opt>
+        <price>16104</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102791,8 +102791,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>10398</price_opt>
-        <price>12993</price>
+        <price_opt>12450</price_opt>
+        <price>15557</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102830,8 +102830,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>6648</price_opt>
-        <price>8308</price>
+        <price_opt>8208</price_opt>
+        <price>10257</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102871,8 +102871,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8634</price_opt>
-        <price>10787</price>
+        <price_opt>10452</price_opt>
+        <price>13062</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102909,8 +102909,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7086</price_opt>
-        <price>8855</price>
+        <price_opt>8706</price_opt>
+        <price>10877</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102947,8 +102947,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8196</price_opt>
-        <price>10240</price>
+        <price_opt>9960</price_opt>
+        <price>12443</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -102987,8 +102987,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6648</price_opt>
-        <price>8308</price>
+        <price_opt>8208</price_opt>
+        <price>10257</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103026,8 +103026,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8502</price_opt>
-        <price>10626</price>
+        <price_opt>10308</price_opt>
+        <price>12880</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103064,8 +103064,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>6960</price_opt>
-        <price>8694</price>
+        <price_opt>8556</price_opt>
+        <price>10694</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103102,8 +103102,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8118</price_opt>
-        <price>10143</price>
+        <price_opt>9870</price_opt>
+        <price>12333</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103143,8 +103143,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6570</price_opt>
-        <price>8211</price>
+        <price_opt>8124</price_opt>
+        <price>10148</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103182,8 +103182,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>8232</price_opt>
-        <price>10289</price>
+        <price_opt>10002</price_opt>
+        <price>12498</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103222,8 +103222,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>6690</price_opt>
-        <price>8357</price>
+        <price_opt>8256</price_opt>
+        <price>10313</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103262,8 +103262,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8670</price_opt>
-        <price>10836</price>
+        <price_opt>10494</price_opt>
+        <price>13117</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103301,8 +103301,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7128</price_opt>
-        <price>8904</price>
+        <price_opt>8748</price_opt>
+        <price>10932</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103340,8 +103340,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8232</price_opt>
-        <price>10289</price>
+        <price_opt>10002</price_opt>
+        <price>12498</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103381,8 +103381,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6690</price_opt>
-        <price>8357</price>
+        <price_opt>8256</price_opt>
+        <price>10313</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103422,8 +103422,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8544</price_opt>
-        <price>10675</price>
+        <price_opt>10350</price_opt>
+        <price>12935</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103461,8 +103461,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>6996</price_opt>
-        <price>8743</price>
+        <price_opt>8604</price_opt>
+        <price>10750</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103500,8 +103500,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8154</price_opt>
-        <price>10192</price>
+        <price_opt>9912</price_opt>
+        <price>12389</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103542,8 +103542,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6612</price_opt>
-        <price>8260</price>
+        <price_opt>8166</price_opt>
+        <price>10204</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103581,8 +103581,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>8388</price_opt>
-        <price>10482</price>
+        <price_opt>10176</price_opt>
+        <price>12717</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103618,8 +103618,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>6840</price_opt>
-        <price>8550</price>
+        <price_opt>8430</price_opt>
+        <price>10531</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103659,8 +103659,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8826</price_opt>
-        <price>11029</price>
+        <price_opt>10674</price_opt>
+        <price>13336</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103698,8 +103698,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>7278</price_opt>
-        <price>9097</price>
+        <price_opt>8922</price_opt>
+        <price>11151</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103737,8 +103737,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8388</price_opt>
-        <price>10482</price>
+        <price_opt>10176</price_opt>
+        <price>12717</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103778,8 +103778,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6840</price_opt>
-        <price>8550</price>
+        <price_opt>8430</price_opt>
+        <price>10531</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103819,8 +103819,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8700</price_opt>
-        <price>10868</price>
+        <price_opt>10524</price_opt>
+        <price>13154</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103858,8 +103858,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>7152</price_opt>
-        <price>8936</price>
+        <price_opt>8778</price_opt>
+        <price>10968</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103897,8 +103897,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8310</price_opt>
-        <price>10385</price>
+        <price_opt>10086</price_opt>
+        <price>12607</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103937,8 +103937,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-180-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6768</price_opt>
-        <price>8453</price>
+        <price_opt>8340</price_opt>
+        <price>10422</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -103977,8 +103977,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>8928</price_opt>
-        <price>11158</price>
+        <price_opt>10788</price_opt>
+        <price>13481</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104016,8 +104016,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>9366</price_opt>
-        <price>11705</price>
+        <price_opt>11286</price_opt>
+        <price>14101</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104054,8 +104054,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>8928</price_opt>
-        <price>11158</price>
+        <price_opt>10788</price_opt>
+        <price>13481</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104092,8 +104092,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>9240</price_opt>
-        <price>11544</price>
+        <price_opt>11136</price_opt>
+        <price>13918</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104130,8 +104130,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-zhozefina-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>8850</price_opt>
-        <price>11061</price>
+        <price_opt>10698</price_opt>
+        <price>13372</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104172,8 +104172,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8634</price_opt>
-        <price>10787</price>
+        <price_opt>10452</price_opt>
+        <price>13062</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104211,8 +104211,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8196</price_opt>
-        <price>10240</price>
+        <price_opt>9960</price_opt>
+        <price>12443</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104251,8 +104251,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6648</price_opt>
-        <price>8308</price>
+        <price_opt>8208</price_opt>
+        <price>10257</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104290,8 +104290,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8502</price_opt>
-        <price>10626</price>
+        <price_opt>10308</price_opt>
+        <price>12880</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104328,8 +104328,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>6960</price_opt>
-        <price>8694</price>
+        <price_opt>8556</price_opt>
+        <price>10694</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104366,8 +104366,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8118</price_opt>
-        <price>10143</price>
+        <price_opt>9870</price_opt>
+        <price>12333</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104404,8 +104404,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-120-kh-190-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6570</price_opt>
-        <price>8211</price>
+        <price_opt>8124</price_opt>
+        <price>10148</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104444,8 +104444,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>8670</price_opt>
-        <price>10836</price>
+        <price_opt>10494</price_opt>
+        <price>13117</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104483,8 +104483,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8232</price_opt>
-        <price>10289</price>
+        <price_opt>10002</price_opt>
+        <price>12498</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104523,8 +104523,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>6690</price_opt>
-        <price>8357</price>
+        <price_opt>8256</price_opt>
+        <price>10313</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104562,8 +104562,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8544</price_opt>
-        <price>10675</price>
+        <price_opt>10350</price_opt>
+        <price>12935</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104600,8 +104600,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>6996</price_opt>
-        <price>8743</price>
+        <price_opt>8604</price_opt>
+        <price>10750</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104645,8 +104645,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8154</price_opt>
-        <price>10192</price>
+        <price_opt>9912</price_opt>
+        <price>12389</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104683,8 +104683,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-veronika-140-kh-190-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>6612</price_opt>
-        <price>8260</price>
+        <price_opt>8166</price_opt>
+        <price>10204</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104723,8 +104723,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>11412</price_opt>
-        <price>14265</price>
+        <price_opt>13596</price_opt>
+        <price>16995</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104767,8 +104767,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>9870</price_opt>
-        <price>12333</price>
+        <price_opt>11850</price_opt>
+        <price>14810</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104809,8 +104809,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>11412</price_opt>
-        <price>14265</price>
+        <price_opt>13596</price_opt>
+        <price>16995</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104848,8 +104848,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>9870</price_opt>
-        <price>12333</price>
+        <price_opt>11850</price_opt>
+        <price>14810</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104887,8 +104887,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>11724</price_opt>
-        <price>14651</price>
+        <price_opt>13950</price_opt>
+        <price>17432</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104926,8 +104926,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>10176</price_opt>
-        <price>12719</price>
+        <price_opt>12198</price_opt>
+        <price>15247</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -104965,8 +104965,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>11850</price_opt>
-        <price>14812</price>
+        <price_opt>14094</price_opt>
+        <price>17614</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105004,8 +105004,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>10308</price_opt>
-        <price>12880</price>
+        <price_opt>12348</price_opt>
+        <price>15429</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105043,8 +105043,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>11340</price_opt>
-        <price>14168</price>
+        <price_opt>13512</price_opt>
+        <price>16886</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105082,8 +105082,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-esmeralda-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>9792</price_opt>
-        <price>12236</price>
+        <price_opt>11766</price_opt>
+        <price>14701</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105121,8 +105121,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-bilijj-oksamit-lamelna-osnova/</url>
-        <price_opt>8520</price_opt>
-        <price>10643</price>
+        <price_opt>10320</price_opt>
+        <price>12899</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105161,8 +105161,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-bilijj-oksamit-metaleva-osnova/</url>
-        <price_opt>6972</price_opt>
-        <price>8711</price>
+        <price_opt>8574</price_opt>
+        <price>10713</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105201,8 +105201,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>8838</price_opt>
-        <price>11045</price>
+        <price_opt>10686</price_opt>
+        <price>13353</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105240,8 +105240,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>7296</price_opt>
-        <price>9113</price>
+        <price_opt>8940</price_opt>
+        <price>11168</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105279,8 +105279,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-chornijj-oksamit-lamelna-osnova/</url>
-        <price_opt>8322</price_opt>
-        <price>10401</price>
+        <price_opt>10104</price_opt>
+        <price>12625</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105318,8 +105318,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-160-kh-200-komplektaciya-karkas-chornijj-oksamit-metaleva-osnova/</url>
-        <price_opt>6780</price_opt>
-        <price>8469</price>
+        <price_opt>8352</price_opt>
+        <price>10440</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105357,8 +105357,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-bilijj-oksamit-lamelna-osnova/</url>
-        <price_opt>7500</price_opt>
-        <price>9370</price>
+        <price_opt>9168</price_opt>
+        <price>11459</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105394,8 +105394,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-bilijj-oksamit-metaleva-osnova/</url>
-        <price_opt>6600</price_opt>
-        <price>8243</price>
+        <price_opt>8148</price_opt>
+        <price>10185</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105431,8 +105431,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>7824</price_opt>
-        <price>9773</price>
+        <price_opt>9534</price_opt>
+        <price>11915</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105468,8 +105468,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>6918</price_opt>
-        <price>8646</price>
+        <price_opt>8514</price_opt>
+        <price>10641</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105505,8 +105505,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-chornijj-oksamit-lamelna-osnova/</url>
-        <price_opt>7308</price_opt>
-        <price>9129</price>
+        <price_opt>8952</price_opt>
+        <price>11187</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105542,8 +105542,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-kvadro-sofa-90-kh-200-komplektaciya-karkas-chornijj-oksamit-metaleva-osnova/</url>
-        <price_opt>6402</price_opt>
-        <price>8002</price>
+        <price_opt>7818</price_opt>
+        <price>9772</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105579,8 +105579,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>8970</price_opt>
-        <price>11206</price>
+        <price_opt>10830</price_opt>
+        <price>13535</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105617,8 +105617,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>7422</price_opt>
-        <price>9274</price>
+        <price_opt>9084</price_opt>
+        <price>11350</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105655,8 +105655,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>8970</price_opt>
-        <price>11206</price>
+        <price_opt>10830</price_opt>
+        <price>13535</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105693,8 +105693,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>7422</price_opt>
-        <price>9274</price>
+        <price_opt>9084</price_opt>
+        <price>11350</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105731,8 +105731,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>8892</price_opt>
-        <price>11109</price>
+        <price_opt>10746</price_opt>
+        <price>13426</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105769,8 +105769,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-ofeliya-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>7344</price_opt>
-        <price>9177</price>
+        <price_opt>8994</price_opt>
+        <price>11241</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105807,8 +105807,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-bilijj-glyanec-lamelna-osnova/</url>
-        <price_opt>12186</price_opt>
-        <price>15231</price>
+        <price_opt>14472</price_opt>
+        <price>18088</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105848,8 +105848,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-bilijj-glyanec-metaleva-osnova/</url>
-        <price_opt>10644</price_opt>
-        <price>13299</price>
+        <price_opt>12726</price_opt>
+        <price>15903</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105886,8 +105886,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-zoloto-lamelna-osnova/</url>
-        <price_opt>12624</price_opt>
-        <price>15778</price>
+        <price_opt>14970</price_opt>
+        <price>18707</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105925,8 +105925,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-zoloto-metaleva-osnova/</url>
-        <price_opt>11082</price_opt>
-        <price>13846</price>
+        <price_opt>13218</price_opt>
+        <price>16522</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -105964,8 +105964,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-korichnevijj-lamelna-osnova/</url>
-        <price_opt>12186</price_opt>
-        <price>15231</price>
+        <price_opt>14472</price_opt>
+        <price>18088</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106003,8 +106003,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-korichnevijj-metaleva-osnova/</url>
-        <price_opt>10644</price_opt>
-        <price>13299</price>
+        <price_opt>12726</price_opt>
+        <price>15903</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106042,8 +106042,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-metalik-lamelna-osnova/</url>
-        <price_opt>12498</price_opt>
-        <price>15617</price>
+        <price_opt>14820</price_opt>
+        <price>18525</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106081,8 +106081,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-metalik-metaleva-osnova/</url>
-        <price_opt>10950</price_opt>
-        <price>13685</price>
+        <price_opt>13074</price_opt>
+        <price>16340</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106120,8 +106120,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-chornijj-lamelna-osnova/</url>
-        <price_opt>12108</price_opt>
-        <price>15134</price>
+        <price_opt>14388</price_opt>
+        <price>17978</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106159,8 +106159,8 @@
         <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://richmangroup.com.ua/product/lizhko-stella-160-kh-200-komplektaciya-karkas-chornijj-metaleva-osnova/</url>
-        <price_opt>10566</price_opt>
-        <price>13202</price>
+        <price_opt>12636</price_opt>
+        <price>15793</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <vendor>Richman</vendor>
@@ -106324,7 +106324,7 @@
       <video></video>
       </offer>
         <offer id="R00000076349" available="true">
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-02/</url>
         <price_opt>18660</price_opt>
@@ -106987,7 +106987,7 @@
       <video></video>
       </offer>
         <offer id="R00000076352" available="true">
-        <stock_quantity>81</stock_quantity>
+        <stock_quantity>79</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5490</price_opt>
@@ -107059,7 +107059,7 @@
       <video></video>
       </offer>
         <offer id="R00000076344" available="true">
-        <stock_quantity>153</stock_quantity>
+        <stock_quantity>142</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-1200-kh-600-bst-01/</url>
         <price_opt>6372</price_opt>
@@ -107138,7 +107138,7 @@
       <video></video>
       </offer>
         <offer id="R00000076340" available="true">
-        <stock_quantity>63</stock_quantity>
+        <stock_quantity>62</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-corner-black-1450-kh-850-bstc-01/</url>
         <price_opt>9372</price_opt>
@@ -107295,7 +107295,7 @@
       <video></video>
       </offer>
         <offer id="R00000076346" available="true">
-        <stock_quantity>90</stock_quantity>
+        <stock_quantity>89</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-1400-kh-600-bstl-01/</url>
         <price_opt>8904</price_opt>
@@ -107711,8 +107711,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087123" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087123" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/kazka-200cm</url>
         <price_opt>1488</price_opt>
@@ -107782,8 +107782,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087125" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087125" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/kazka-250cm</url>
         <price_opt>2688</price_opt>
@@ -107925,8 +107925,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087129" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087129" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/elitna-220cm</url>
         <price_opt>2316</price_opt>
@@ -108658,8 +108658,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087150" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087150" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=128</url>
         <price_opt>2418</price_opt>
@@ -108688,8 +108688,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087151" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087151" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=131</url>
         <price_opt>2928</price_opt>
@@ -108719,8 +108719,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087152" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087152" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=130</url>
         <price_opt>4830</price_opt>
@@ -108841,8 +108841,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087156" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087156" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=105</url>
         <price_opt>4188</price_opt>
@@ -108873,8 +108873,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087157" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087157" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=108</url>
         <price_opt>5628</price_opt>
@@ -108904,8 +108904,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087158" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087158" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=100</url>
         <price_opt>6942</price_opt>
@@ -109001,8 +109001,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087161" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087161" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=99</url>
         <price_opt>4188</price_opt>
@@ -109255,8 +109255,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087169" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087169" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=111</url>
         <price_opt>3942</price_opt>
@@ -109385,8 +109385,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087173" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087173" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/index.php?route=product/product&amp;product_id=114</url>
         <price_opt>12828</price_opt>
@@ -109992,8 +109992,8 @@
         <param name="Вага, кг:">3,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086729" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086729" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-zi-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>1584</price_opt>
@@ -111779,8 +111779,8 @@
         <param name="Вага, кг:">7,7</param>
       <video></video>
       </offer>
-        <offer id="R00000086776" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086776" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>2022</price_opt>
@@ -111858,8 +111858,8 @@
         <param name="Вага, кг:">7</param>
       <video></video>
       </offer>
-        <offer id="R00000086778" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086778" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-z-chavunnoiu-kryshkoiu-tm-syton/</url>
         <price_opt>1956</price_opt>
@@ -112691,8 +112691,8 @@
         <param name="Вага, кг:">4,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086801" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086801" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-300kh140-mm-tm-syton/</url>
         <price_opt>1404</price_opt>
