@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 12:00">
+<yml_catalog date="2026-12-23 12:26">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -378,7 +378,7 @@
       <video></video>
       </offer>
         <offer id="R00000046588" available="true">
-        <stock_quantity>128</stock_quantity>
+        <stock_quantity>127</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-dekart-komplektaciya-khrom-mekhanizm-synshro-obbivka-sitka-chorna/</url>
         <price_opt>6822</price_opt>
@@ -1200,7 +1200,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>86</stock_quantity>
+        <stock_quantity>99</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4848</price_opt>
@@ -1436,7 +1436,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002376" available="true">
-        <stock_quantity>239</stock_quantity>
+        <stock_quantity>432</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-rodzher-komplektaciya-khrom-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>6378</price_opt>
@@ -1670,7 +1670,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003214" available="true">
-        <stock_quantity>75</stock_quantity>
+        <stock_quantity>74</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-solana-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4542</price_opt>
@@ -2037,8 +2037,8 @@
         <param name="Об'єм упаковки:">0,14 м3</param>
       <video></video>
       </offer>
-        <offer id="IM0000032" available="true">
-        <stock_quantity>12</stock_quantity>
+        <offer id="IM0000032" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-bali-komplektaciya-sf-khrom-sf-obivka-chornijj/</url>
         <price_opt>6438</price_opt>
@@ -2087,7 +2087,7 @@
       <video></video>
       </offer>
         <offer id="IM0000031" available="true">
-        <stock_quantity>83</stock_quantity>
+        <stock_quantity>133</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-bali-komplektaciya-khrom-mekhanizm-dt-deep-tilt-obbivka-chornijj/</url>
         <price_opt>5790</price_opt>
@@ -2909,8 +2909,8 @@
         <param name="Об'єм пакуванння:">0,18 м3</param>
       <video></video>
       </offer>
-        <offer id="IM0000038" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="IM0000038" available="true">
+        <stock_quantity>20</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-gavai-komplektaciya-khrom-mekhanizm-dt-deep-tilt-obbivka-chornijj/</url>
         <price_opt>7002</price_opt>
@@ -3575,7 +3575,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003125" available="true">
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-bezhevijj/</url>
         <price_opt>12462</price_opt>
@@ -3677,7 +3677,7 @@
       <video></video>
       </offer>
         <offer id="ADD0001742" available="true">
-        <stock_quantity>27</stock_quantity>
+        <stock_quantity>28</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-korichnevijj/</url>
         <price_opt>12462</price_opt>
@@ -3750,7 +3750,7 @@
       <video></video>
       </offer>
         <offer id="IM0000007" available="true">
-        <stock_quantity>50</stock_quantity>
+        <stock_quantity>69</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-chornijj/</url>
         <price_opt>12462</price_opt>
@@ -3822,7 +3822,7 @@
       <video></video>
       </offer>
         <offer id="ADD0001832" available="true">
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-kongres-komplektaciya-khrom-mekhanizm-m-2-shirokijj-anyfix-wide-obbivka-shkira-lyuks-korichneva-kombinovana/</url>
         <price_opt>18780</price_opt>
@@ -4582,8 +4582,8 @@
         <param name="Об'єм упаковки:">0,18 м3</param>
       <video></video>
       </offer>
-        <offer id="IM0000091" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="IM0000091" available="true">
+        <stock_quantity>50</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-toronto-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-chornijj/</url>
         <price_opt>5532</price_opt>
@@ -4734,7 +4734,7 @@
       <video></video>
       </offer>
         <offer id="ADD0002639" available="true">
-        <stock_quantity>87</stock_quantity>
+        <stock_quantity>85</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/lavka-rozkladna-romeo/</url>
         <price_opt>2154</price_opt>
@@ -18339,8 +18339,8 @@
         <param name="Об'єм пакування:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076086" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000076086" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/lizhko-nikol-rozmir-160-kh-200-komplektaciya-komfort-obbivka-teddi-17/</url>
         <price_opt>14280</price_opt>
@@ -34190,8 +34190,8 @@
         <param name="Об'єм пакування:">0,85 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000048153" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000048153" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-amigo-komplektaciya-podvijjnijj-obbivka-simpl-54-karkas-chornijj/</url>
         <price_opt>11934</price_opt>
@@ -35403,8 +35403,8 @@
         <param name="Об'єм пакування:">0,82 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000059471" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000059471" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-bredli-komplektaciya-odinarnijj-zi-spinkoyu-i-pidlokitnikom-obbivka-teddi-05/</url>
         <price_opt>13212</price_opt>
@@ -52258,8 +52258,8 @@
         <param name="Об'єм пакування:">0,78 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000029655" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000029655" available="true">
+        <stock_quantity>2</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-spejjs-komplektaciya-podvijjnijj-na-derevyanikh-nizhkakh-venge-obbivka-flajj-2230/</url>
         <price_opt>11046</price_opt>
@@ -56312,7 +56312,7 @@
       <video></video>
       </offer>
         <offer id="R00000056663" available="true">
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/divan-florida-komplektaciya-podvijjnijj-obbivka-prajjm-eks-espreso/</url>
         <price_opt>10644</price_opt>
@@ -61945,8 +61945,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049868" available="true">
-        <stock_quantity>3</stock_quantity>
+        <offer id="R00000049868" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-medzhik-dark-grei%cc%86/</url>
         <price_opt>6738</price_opt>
@@ -67726,8 +67726,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000051451" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000051451" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-elit-pro-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>10416</price_opt>
@@ -72011,7 +72011,7 @@
       <video></video>
       </offer>
         <offer id="R00000051644" available="true">
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-rokki-95/</url>
         <price_opt>8820</price_opt>
@@ -72064,7 +72064,7 @@
       <video></video>
       </offer>
         <offer id="R00000053501" available="true">
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-2-anyfix-obbivka-salviya-97/</url>
         <price_opt>8820</price_opt>
@@ -72388,7 +72388,7 @@
       <video></video>
       </offer>
         <offer id="R00000051449" available="true">
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p2-mekhanizm-m-1-tilt-obbivka-rokki-95/</url>
         <price_opt>8382</price_opt>
@@ -75536,7 +75536,7 @@
       <video></video>
       </offer>
         <offer id="R00000013986" available="true">
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-samba-komplektaciya-sf-khrom-cf-obbivka-flai%cc%86-2230/</url>
         <price_opt>3960</price_opt>
@@ -79484,8 +79484,8 @@
         <param name="Об'єм пакування:">0,43 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000042548" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000042548" available="true">
+        <stock_quantity>10</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-plastik-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>5178</price_opt>
@@ -80983,8 +80983,8 @@
         <param name="Габарити упаковки:">500 x 500 x 450 мм</param>
       <video></video>
       </offer>
-        <offer id="R00000044930" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000044930" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-star-komplektaciya-khrom-mekhanizm-piastra-obbivka-sitka-chorna-sira-sidinnya/</url>
         <price_opt>3228</price_opt>
@@ -82206,8 +82206,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000056035" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000056035" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-frajjdejj-komplektaciya-plastik-mekhanizm-m-1-tilt-obbivka-sitka-chorna-sinya/</url>
         <price_opt>3294</price_opt>
@@ -106886,7 +106886,7 @@
       <video></video>
       </offer>
         <offer id="R00000076336" available="true">
-        <stock_quantity>113</stock_quantity>
+        <stock_quantity>111</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/komplekt-stilciv-office-sbof-01/</url>
         <price_opt>6930</price_opt>
@@ -106973,7 +106973,7 @@
       <video></video>
       </offer>
         <offer id="R00000076349" available="true">
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-02/</url>
         <price_opt>19452</price_opt>
@@ -107636,7 +107636,7 @@
       <video></video>
       </offer>
         <offer id="R00000076352" available="true">
-        <stock_quantity>77</stock_quantity>
+        <stock_quantity>76</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5640</price_opt>
@@ -107673,7 +107673,7 @@
       <video></video>
       </offer>
         <offer id="R00000076353" available="true">
-        <stock_quantity>182</stock_quantity>
+        <stock_quantity>181</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-white-fbsth-02/</url>
         <price_opt>5454</price_opt>
@@ -107944,7 +107944,7 @@
       <video></video>
       </offer>
         <offer id="R00000076346" available="true">
-        <stock_quantity>89</stock_quantity>
+        <stock_quantity>88</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-1400-kh-600-bstl-01/</url>
         <price_opt>9120</price_opt>
@@ -108029,7 +108029,7 @@
       <video></video>
       </offer>
         <offer id="R00000076345" available="true">
-        <stock_quantity>95</stock_quantity>
+        <stock_quantity>94</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-1200-kh-600-bst-02/</url>
         <price_opt>6708</price_opt>
@@ -108466,8 +108466,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087126" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000087126" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/elitna-150cm</url>
         <price_opt>1458</price_opt>
@@ -110484,8 +110484,8 @@
         <param name="Вага, кг:">2,8</param>
       <video></video>
       </offer>
-        <offer id="R00000086725" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086725" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-zharovnia-28-sm-280kh60-zi-sklianoiu-kryshkoiu/</url>
         <price_opt>1044</price_opt>
@@ -110641,8 +110641,8 @@
         <param name="Вага, кг:">3,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086729" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086729" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-zi-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>1734</price_opt>
@@ -110875,8 +110875,8 @@
         <param name="Вага, кг:">1,8</param>
       <video></video>
       </offer>
-        <offer id="R00000086735" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086735" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-220kh40-mm-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>774</price_opt>
@@ -111107,8 +111107,8 @@
         <param name="Вага, кг:">2,5</param>
       <video></video>
       </offer>
-        <offer id="R00000086741" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086741" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-soteinyk-240kh60-mm-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>930</price_opt>
@@ -111262,8 +111262,8 @@
         <param name="Вага, кг:">2,8</param>
       <video></video>
       </offer>
-        <offer id="R00000086745" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086745" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-280kh40-mm-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>1098</price_opt>
@@ -111299,8 +111299,8 @@
         <param name="Вага, кг:">3</param>
       <video></video>
       </offer>
-        <offer id="R00000086746" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086746" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-soteinyk-280kh60-mm-z-derevianoiu-ruchkoiu-ta-sklianoiu-kryshkoiu-tm-siton/</url>
         <price_opt>1098</price_opt>
@@ -112428,8 +112428,8 @@
         <param name="Вага, кг:">7,7</param>
       <video></video>
       </offer>
-        <offer id="R00000086776" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086776" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>2172</price_opt>
@@ -112507,8 +112507,8 @@
         <param name="Вага, кг:">7</param>
       <video></video>
       </offer>
-        <offer id="R00000086778" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086778" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-z-chavunnoiu-kryshkoiu-tm-syton/</url>
         <price_opt>2100</price_opt>
@@ -113297,8 +113297,8 @@
         <param name="Вага, кг:">4,9</param>
       <video></video>
       </offer>
-        <offer id="R00000086800" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086800" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/husiatnytsia-chavunna-35-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>1584</price_opt>
@@ -113340,8 +113340,8 @@
         <param name="Вага, кг:">4,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086801" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086801" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-8-l-300kh140-mm-tm-syton/</url>
         <price_opt>1548</price_opt>
@@ -114328,8 +114328,8 @@
         <param name="Вага, кг:">3,9</param>
       <video></video>
       </offer>
-        <offer id="R00000086828" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086828" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-z-chavunnoiu-kryshkoiu-skovorodoiu-tm-syton/</url>
         <price_opt>1194</price_opt>
@@ -114484,8 +114484,8 @@
         <param name="Вага, кг:">3,5</param>
       <video></video>
       </offer>
-        <offer id="R00000086832" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086832" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-z-chavunnoiu-kryshkoiu-tm-syton/</url>
         <price_opt>1128</price_opt>
@@ -114906,8 +114906,8 @@
         <param name="Вага, кг:">2,6</param>
       <video></video>
       </offer>
-        <offer id="R00000086844" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086844" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/husiatnytsia-chavunna-35-l-tm-syton/</url>
         <price_opt>1008</price_opt>
@@ -115487,8 +115487,8 @@
         <param name="Вага, кг:">2,1</param>
       <video></video>
       </offer>
-        <offer id="R00000086859" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086859" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kastrulia-chavunna-2-l-200kh100-mm-tm-syton/</url>
         <price_opt>852</price_opt>
@@ -115919,8 +115919,8 @@
         <param name="Вага, кг:">2,1</param>
       <video></video>
       </offer>
-        <offer id="R00000086871" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086871" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-soteinyk-240kh60-mm-z-derevianoiu-ruchkoiu-tm-siton/</url>
         <price_opt>798</price_opt>
@@ -116911,8 +116911,8 @@
         <param name="Вага, кг:">1,4</param>
       <video></video>
       </offer>
-        <offer id="R00000086898" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000086898" available="true">
+        <stock_quantity>1</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/skovoroda-chavunna-220kh40-mm-z-derevianoiu-ruchkoiu-tm-syton/</url>
         <price_opt>642</price_opt>
@@ -118224,8 +118224,8 @@
         <param name="Вага, кг:">0,555</param>
       <video></video>
       </offer>
-        <offer id="R00000086939" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000086939" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://syton.com.ua/kryshka-skliana-z-metalevym-obidkom-diametr-28-sm-tm-siton/</url>
         <price_opt>324</price_opt>
