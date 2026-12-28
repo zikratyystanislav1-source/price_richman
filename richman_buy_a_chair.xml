@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 19:58">
+<yml_catalog date="2026-12-28 11:08">
   <shop>
     <name>Richman</name>
     <company>Richman</company>
@@ -942,7 +942,7 @@
       <video></video>
       </offer>
         <offer id="IM0000030" available="true">
-        <stock_quantity>58</stock_quantity>
+        <stock_quantity>57</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-keln-komplektaciya-sf-khrom-sf-obbivka-sitka-chorna/</url>
         <price_opt>5862</price_opt>
@@ -1200,7 +1200,7 @@
       <video></video>
       </offer>
         <offer id="ADD0003210" available="true">
-        <stock_quantity>80</stock_quantity>
+        <stock_quantity>79</stock_quantity>
         <origin>Import</origin>
         <url>https://richmangroup.com.ua/product/krislo-monero-komplektaciya-khrom-mekhanizm-m-1-tilt-obbivka-sitka-chorna/</url>
         <price_opt>4848</price_opt>
@@ -5382,7 +5382,7 @@
       <video></video>
       </offer>
         <offer id="R00000042293" available="true">
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/pidstavka-pid-kviti-kvitkar-velika/</url>
         <price_opt>774</price_opt>
@@ -63676,8 +63676,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049868" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049868" available="true">
+        <stock_quantity>6</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-medzhik-dark-grei%cc%86/</url>
         <price_opt>6738</price_opt>
@@ -63724,7 +63724,7 @@
       <video></video>
       </offer>
         <offer id="R00000049728" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-medzhik-lai%cc%86t-grei%cc%86/</url>
         <price_opt>6738</price_opt>
@@ -63770,8 +63770,8 @@
         <param name="Об'єм упаковки:">0,17 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000049869" available="false">
-        <stock_quantity>0</stock_quantity>
+        <offer id="R00000049869" available="true">
+        <stock_quantity>4</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-bonus-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-medzhik-shokolad/</url>
         <price_opt>6738</price_opt>
@@ -74497,7 +74497,7 @@
       <video></video>
       </offer>
         <offer id="R00000054507" available="true">
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-rokki-100/</url>
         <price_opt>8382</price_opt>
@@ -74663,7 +74663,7 @@
       <video></video>
       </offer>
         <offer id="R00000054505" available="true">
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-flajj-2230/</url>
         <price_opt>8382</price_opt>
@@ -74714,7 +74714,7 @@
       <video></video>
       </offer>
         <offer id="R00000054509" available="true">
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <origin>Express_domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-mankhetten-yu-komplektaciya-khrom-p3-mekhanizm-m-1-tilt-obbivka-florida-blek/</url>
         <price_opt>8718</price_opt>
@@ -81216,7 +81216,7 @@
       <video></video>
       </offer>
         <offer id="R00000042548" available="true">
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <origin>Domestik</origin>
         <url>https://richmangroup.com.ua/product/krislo-ekspert-komplektaciya-plastik-mekhanizm-m-2-anyfix-obbivka-sitka-chorna/</url>
         <price_opt>5178</price_opt>
@@ -110933,8 +110933,8 @@
         <param name="Вага виробу:">35 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076335" available="true">
-        <stock_quantity>85</stock_quantity>
+        <offer id="R00000076335" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/komplekt-stilciv-office-chrom-sbof-01chr/</url>
         <price_opt>6930</price_opt>
@@ -110975,8 +110975,8 @@
         <param name="Кількість виробів:">3</param>
       <video></video>
       </offer>
-        <offer id="R00000076336" available="true">
-        <stock_quantity>107</stock_quantity>
+        <offer id="R00000076336" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/komplekt-stilciv-office-sbof-01/</url>
         <price_opt>6930</price_opt>
@@ -111017,8 +111017,8 @@
         <param name="Кількість виробів:">3</param>
       <video></video>
       </offer>
-        <offer id="R00000076325" available="true">
-        <stock_quantity>14</stock_quantity>
+        <offer id="R00000076325" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-igrove-sportdrive-game-black-sd-15/</url>
         <price_opt>7254</price_opt>
@@ -111062,8 +111062,8 @@
         <param name="Об'ємна вага:">42,9 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076349" available="true">
-        <stock_quantity>7</stock_quantity>
+        <offer id="R00000076349" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-02/</url>
         <price_opt>19452</price_opt>
@@ -111107,8 +111107,8 @@
         <param name="Об'ємна вага:">45,84 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076338" available="true">
-        <stock_quantity>25</stock_quantity>
+        <offer id="R00000076338" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-kachalka-vr-massage-vrm-03/</url>
         <price_opt>19452</price_opt>
@@ -111152,8 +111152,8 @@
         <param name="Об'ємна вага:">45,84 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076330" available="true">
-        <stock_quantity>8</stock_quantity>
+        <offer id="R00000076330" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-air-pump-up-ap-01/</url>
         <price_opt>23832</price_opt>
@@ -111201,8 +111201,8 @@
         <param name="Об'ємна вага:">49,06 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076331" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000076331" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-air-pump-up-ap-02/</url>
         <price_opt>23832</price_opt>
@@ -111250,8 +111250,8 @@
         <param name="Об'ємна вага:">49,06 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076326" available="true">
-        <stock_quantity>6</stock_quantity>
+        <offer id="R00000076326" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-bhd-01/</url>
         <price_opt>23982</price_opt>
@@ -111298,8 +111298,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076329" available="true">
-        <stock_quantity>8</stock_quantity>
+        <offer id="R00000076329" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-black-bhd-06/</url>
         <price_opt>27120</price_opt>
@@ -111346,8 +111346,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076327" available="true">
-        <stock_quantity>7</stock_quantity>
+        <offer id="R00000076327" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-gold-bhd-05/</url>
         <price_opt>22104</price_opt>
@@ -111394,8 +111394,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076328" available="true">
-        <stock_quantity>15</stock_quantity>
+        <offer id="R00000076328" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-doctor-grey-bhd-03/</url>
         <price_opt>23982</price_opt>
@@ -111442,8 +111442,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076350" available="true">
-        <stock_quantity>15</stock_quantity>
+        <offer id="R00000076350" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-nietzsche-bhn-01/</url>
         <price_opt>23982</price_opt>
@@ -111492,8 +111492,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076351" available="true">
-        <stock_quantity>21</stock_quantity>
+        <offer id="R00000076351" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-hara-nietzsche-bhn-02/</url>
         <price_opt>23982</price_opt>
@@ -111542,8 +111542,8 @@
         <param name="Об'ємна вага:">58,91 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076332" available="true">
-        <stock_quantity>1</stock_quantity>
+        <offer id="R00000076332" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-leather-st-01/</url>
         <price_opt>23832</price_opt>
@@ -111591,8 +111591,8 @@
         <param name="Об'ємна вага:">49,4 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076333" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000076333" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-st-03/</url>
         <price_opt>23832</price_opt>
@@ -111640,8 +111640,8 @@
         <param name="Об'ємна вага:">49,4 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076334" available="true">
-        <stock_quantity>6</stock_quantity>
+        <offer id="R00000076334" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/krislo-standup-st-04/</url>
         <price_opt>25848</price_opt>
@@ -111689,8 +111689,8 @@
         <param name="Об'ємна вага:">73,08 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076354" available="true">
-        <stock_quantity>44</stock_quantity>
+        <offer id="R00000076354" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-lux-2-motors-flo-01/</url>
         <price_opt>13344</price_opt>
@@ -111725,8 +111725,8 @@
         <param name="Об'ємна вага:">15,77 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076352" available="true">
-        <stock_quantity>76</stock_quantity>
+        <offer id="R00000076352" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-black-fbsth-01/</url>
         <price_opt>5640</price_opt>
@@ -111762,8 +111762,8 @@
         <param name="Об'ємна вага:">8,54 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076353" available="true">
-        <stock_quantity>180</stock_quantity>
+        <offer id="R00000076353" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-karkas-standup-user-white-fbsth-02/</url>
         <price_opt>5454</price_opt>
@@ -111797,8 +111797,8 @@
         <param name="Об'ємна вага:">8,54 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076344" available="true">
-        <stock_quantity>140</stock_quantity>
+        <offer id="R00000076344" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-1200-kh-600-bst-01/</url>
         <price_opt>6708</price_opt>
@@ -111837,8 +111837,8 @@
         <param name="Об'єм пакування:">0,076 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076341" available="true">
-        <stock_quantity>33</stock_quantity>
+        <offer id="R00000076341" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-black-glass-1200-kh-600-bst-11-new/</url>
         <price_opt>13614</price_opt>
@@ -111876,8 +111876,8 @@
         <param name="Об'єм пакування:">0,123 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076340" available="true">
-        <stock_quantity>60</stock_quantity>
+        <offer id="R00000076340" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-corner-black-1450-kh-850-bstc-01/</url>
         <price_opt>10038</price_opt>
@@ -111917,8 +111917,8 @@
         <param name="Об'ємна вага:">38,94 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076343" available="true">
-        <stock_quantity>34</stock_quantity>
+        <offer id="R00000076343" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-game-black-rgb-led-1200-kh-600-bst-01led/</url>
         <price_opt>8304</price_opt>
@@ -111956,8 +111956,8 @@
         <param name="Об'єм пакування:">0,086 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076347" available="true">
-        <stock_quantity>66</stock_quantity>
+        <offer id="R00000076347" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-black-bsth-01/</url>
         <price_opt>6084</price_opt>
@@ -111995,8 +111995,8 @@
         <param name="Об'ємна вага:">11,95 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076348" available="true">
-        <stock_quantity>29</stock_quantity>
+        <offer id="R00000076348" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-home-1000-kh-600-white-bsth-02/</url>
         <price_opt>6084</price_opt>
@@ -112033,8 +112033,8 @@
         <param name="Об'ємна вага:">11,95 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076346" available="true">
-        <stock_quantity>86</stock_quantity>
+        <offer id="R00000076346" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-1400-kh-600-bstl-01/</url>
         <price_opt>9120</price_opt>
@@ -112073,8 +112073,8 @@
         <param name="Об'єм пакування:">0,069 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076339" available="true">
-        <stock_quantity>22</stock_quantity>
+        <offer id="R00000076339" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-loft-bstls-01/</url>
         <price_opt>19680</price_opt>
@@ -112118,8 +112118,8 @@
         <param name="Об'ємна вага:">53,1 кг</param>
       <video></video>
       </offer>
-        <offer id="R00000076345" available="true">
-        <stock_quantity>92</stock_quantity>
+        <offer id="R00000076345" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-1200-kh-600-bst-02/</url>
         <price_opt>6708</price_opt>
@@ -112158,8 +112158,8 @@
         <param name="Об'єм пакування:">0,076 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000076342" available="true">
-        <stock_quantity>35</stock_quantity>
+        <offer id="R00000076342" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Китай</origin>
         <url>https://richmangroup.com.ua/product/regulovanijj-stil-standup-white-glass-1200-kh-600-bst-12-new/</url>
         <price_opt>13614</price_opt>
@@ -112197,8 +112197,8 @@
         <param name="Об'єм пакування:">0,123 м3</param>
       <video></video>
       </offer>
-        <offer id="R00000087116" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087116" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/karpatskya-150cm</url>
         <price_opt>1242</price_opt>
@@ -112592,8 +112592,8 @@
         <param name="Країна бренду:">Україна</param>
       <video></video>
       </offer>
-        <offer id="R00000087127" available="true">
-        <stock_quantity>5</stock_quantity>
+        <offer id="R00000087127" available="false">
+        <stock_quantity>0</stock_quantity>
         <origin>Україна</origin>
         <url>https://zelenederevo.com.ua/elitna-180cm</url>
         <price_opt>2130</price_opt>
